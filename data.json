@@ -1,7 +1,7 @@
 {
   "schema": "llm-search-api/v1",
-  "generated_at": "2026-12-03T03:30:36.359683+00:00",
-  "generated_at_cst": "2026-12-03T11:30:36.359705+08:00",
+  "generated_at": "2026-12-03T05:04:32.300201+00:00",
+  "generated_at_cst": "2026-12-03T13:04:32.300222+08:00",
   "schedule": "daily 09:00-11:00 Asia/Shanghai",
   "sources": {
     "firecrawl": "http://127.0.0.1:3002",
@@ -38,8 +38,8 @@
             "priority": "",
             "engines": [
               "bing",
-              "google cse",
-              "duckduckgo"
+              "duckduckgo",
+              "google cse"
             ],
             "positions": [
               2,
@@ -70,15 +70,15 @@
             "priority": "",
             "engines": [
               "bing",
-              "google cse",
-              "duckduckgo"
+              "duckduckgo",
+              "google cse"
             ],
             "positions": [
               1,
-              3,
+              7,
               5
             ],
-            "score": 4.6,
+            "score": 4.0285714285714285,
             "category": "general",
             "publishedDate": null,
             "iframe_src": null
@@ -108,12 +108,12 @@
             ],
             "score": 1.0,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVgB4vKxINIOllunVpWKWcdqbdHH06vexELwnTGlxM3wUuAZ9SZAP5koQsayNDDCS_cseXlOPgupAEkEA-q47eZXamgN9zkvF3c80XZ2qY_0Q3qFPyLP745YuZKyQC-yE4F3LDoifPc4aGbvC0p5DpMjUcIpOEENlD76utv0XBcOwL",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1gIDVlpMBTBKl9h-q8zjCUdzl6fp_QfwfNKKwUsM8IJfI6QMJEudWV-GxuUjtTUH3WAJvw-jXql-JXsEzp7GCMxM8GEQ4EF0pA7SlsZPnEJ_H_eXFlw3rLd0HS8xDQZ7TiXwLtXtI7a1As4wjCGohvxafyPVQmh7KJ2v2Bf6l6rsJ",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVgB4vKxINIOllunVpWKWcdqbdHH06vexELwnTGlxM3wUuAZ9SZAP5koQsayNDDCS_cseXlOPgupAEkEA-q47eZXamgN9zkvF3c80XZ2qY_0Q3qFPyLP745YuZKyQC-yE4F3LDoifPc4aGbvC0p5DpMjUcIpOEENlD76utv0XBcOwL",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1gIDVlpMBTBKl9h-q8zjCUdzl6fp_QfwfNKKwUsM8IJfI6QMJEudWV-GxuUjtTUH3WAJvw-jXql-JXsEzp7GCMxM8GEQ4EF0pA7SlsZPnEJ_H_eXFlw3rLd0HS8xDQZ7TiXwLtXtI7a1As4wjCGohvxafyPVQmh7KJ2v2Bf6l6rsJ",
               "",
               "",
               ""
@@ -165,16 +165,16 @@
             "metadata": "",
             "priority": "",
             "engines": [
-              "google cse",
-              "duckduckgo"
+              "duckduckgo",
+              "google cse"
             ],
             "open_group": false,
             "close_group": false,
             "positions": [
-              17,
+              11,
               4
             ],
-            "score": 0.6176470588235294,
+            "score": 0.6818181818181819,
             "category": "general",
             "url": "https://juejin.cn/post/7421815032184782860",
             "engine": "google cse",
@@ -182,6 +182,42 @@
               "https",
               "juejin.cn",
               "/post/7421815032184782860",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "JSON Engine - SearXNG Documentation (2026.11.23+a7163d091)",
+            "content": "Configuration: url_prefix · title_query · content_query · thumbnail_query",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "",
+            "publishedDate": null,
+            "pubdate": null,
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              2
+            ],
+            "score": 0.5,
+            "category": "general",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1gWayCkQGmo4e_KYRLmqfvhrDKu3F8_1ayAJmju9N1T1uI7nLjFaswyViYuhXiBxCFXUD_I66h4fUXhGldJowe8mTY5gI_OQ-yZLcPe9cYwhvWcLCaMBbHmZGebYYz9FkHB0FPMmtIu3I_3KxP8XFRJp6HnJdlmU3ES4trY27FgNPhjCkCeVA7lgI",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1gWayCkQGmo4e_KYRLmqfvhrDKu3F8_1ayAJmju9N1T1uI7nLjFaswyViYuhXiBxCFXUD_I66h4fUXhGldJowe8mTY5gI_OQ-yZLcPe9cYwhvWcLCaMBbHmZGebYYz9FkHB0FPMmtIu3I_3KxP8XFRJp6HnJdlmU3ES4trY27FgNPhjCkCeVA7lgI",
               "",
               "",
               ""
@@ -224,42 +260,6 @@
             ]
           },
           {
-            "template": "default.html",
-            "title": "JSON Engine - SearXNG Documentation (2026.11.23+a7163d091)",
-            "content": "Configuration: url_prefix · title_query · content_query · thumbnail_query",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "",
-            "publishedDate": null,
-            "pubdate": null,
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              2
-            ],
-            "score": 0.5,
-            "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVgd_ILDtNvfhV4h-FtqXWXQmJ-KKjgCkfjHfcRxdMYBeYDIaLnwbiesEykjp1nYGye4NJtz0arAmUxGmHbRElVx2Bpa41rvZ28Dbb799amdX30i-AY-Bsslft0GcWDD5IJrZs7kMxkM4vNrAlxs5F0q2QxKwdCy5DaT_LywHctjLtjsw6b-4qffgO",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVgd_ILDtNvfhV4h-FtqXWXQmJ-KKjgCkfjHfcRxdMYBeYDIaLnwbiesEykjp1nYGye4NJtz0arAmUxGmHbRElVx2Bpa41rvZ28Dbb799amdX30i-AY-Bsslft0GcWDD5IJrZs7kMxkM4vNrAlxs5F0q2QxKwdCy5DaT_LywHctjLtjsw6b-4qffgO",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
             "url": "https://lagnchain.readthedocs.io/en/stable/ecosystem/searx.html",
             "title": "SearxNG Search API — LangChain 0.0.149",
             "content": "This page covers how to use the SearxNG search API within LangChain. It is broken into two parts: installation and setup, and then references to the specific ...",
@@ -282,9 +282,9 @@
             ],
             "positions": [
               8,
-              9
+              16
             ],
-            "score": 0.4722222222222222,
+            "score": 0.375,
             "category": "general",
             "publishedDate": null,
             "iframe_src": null
@@ -292,7 +292,7 @@
           {
             "url": "https://github.com/searxng/searxng/blob/master/searx/engines/json_engine.py",
             "title": "searxng/searx/engines/json_engine.py at master - GitHub",
-            "content": "SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are …",
+            "content": "SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -348,6 +348,42 @@
               "https",
               "docs.litellm.ai",
               "/docs/search/searxng",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "SearXNG Documentation (2026.12.1+21ec6283b)",
+            "content": "JSON Engine · 500px · Alpine Linux Packages · Anna's Archive · Arch Linux · arXiv ... Search API · Plugins · Answerers · Translation · Makefile & ./manage · reST ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTjfAn7cX_8r6RVgCqamitYT4ZEyMi0Y2cQpWxsmxeZmHsgeXw68Rq6uH3U",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              3
+            ],
+            "score": 0.3333333333333333,
+            "category": "general",
+            "url": "https://searxng.org/",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "searxng.org",
+              "/",
               "",
               "",
               ""
@@ -414,12 +450,12 @@
             ],
             "score": 0.25,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVg63xflrkgBhl8fmIlbTo2OxSjigNwl4YIthSzFcxRdK17LdZPDII9JWe1Q88eWOxaVix0xh79e2fI-dtneRPEO2gZ3s4zXJkq9qVL7xd2ae4ZZlz6Ju1gLhMhIaKYPDLQ0Q1UpVaH0dEw4XO2EQLsQz97qF7KVDAqQdNwI3vPrQGXYZdYsb2Cw",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1gxRQ5HA2lXIAmxeTKsE_aypV5UCHnkI7qDz5X_y275GcTe-_NNR_QHAnDq7jTBXrJyHu3_thHRtxkwD4DoAZm3SfwNuSv3iO7QJQgzWAkKPyKcQGYhh-9ilVqqT-7HumG538jup1nlKDfAZZYXccZvKy1XSqaweixPZcEOHt_uo4DG4eDCehDA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVg63xflrkgBhl8fmIlbTo2OxSjigNwl4YIthSzFcxRdK17LdZPDII9JWe1Q88eWOxaVix0xh79e2fI-dtneRPEO2gZ3s4zXJkq9qVL7xd2ae4ZZlz6Ju1gLhMhIaKYPDLQ0Q1UpVaH0dEw4XO2EQLsQz97qF7KVDAqQdNwI3vPrQGXYZdYsb2Cw",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1gxRQ5HA2lXIAmxeTKsE_aypV5UCHnkI7qDz5X_y275GcTe-_NNR_QHAnDq7jTBXrJyHu3_thHRtxkwD4DoAZm3SfwNuSv3iO7QJQgzWAkKPyKcQGYhh-9ilVqqT-7HumG538jup1nlKDfAZZYXccZvKy1XSqaweixPZcEOHt_uo4DG4eDCehDA",
               "",
               "",
               ""
@@ -450,48 +486,12 @@
             ],
             "score": 0.2,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVhNQxIWu5MWeImimMP-kg0dFWSS8zKOKWRdz8oM7TFyf7Lorp13KzOuulWE0HRgHbgeKpMfsjOfRSBC2noTHbFdETzZpbCydAW1ctbEJ0Jyx_yR7r_Jq48eV_VxE-ybB1HJkLIbhVhjwlL11tToEnai7bxArZNTLOB0wJfzYhVZnsVx76TXjsGruDYiHh6Mvhx2cK",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1hEgvvxYe9AMLlTH29yh_XwQiEYcsf6PpNXIQzr6Cm0KbgdbZtTBVrj0UbfjCfiiDtYuuXEBMiFK5elxPVBWmCZCb6cilKggNcKUrEXWrbycVGBGC8CDbx4YtVIONHH47XzqSLGaM-tof4XdxJnrXUeaCodNXgcFAa2E0Mt55cFzKsOR2XDXN3lkSVgNhXac0b50A",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVhNQxIWu5MWeImimMP-kg0dFWSS8zKOKWRdz8oM7TFyf7Lorp13KzOuulWE0HRgHbgeKpMfsjOfRSBC2noTHbFdETzZpbCydAW1ctbEJ0Jyx_yR7r_Jq48eV_VxE-ybB1HJkLIbhVhjwlL11tToEnai7bxArZNTLOB0wJfzYhVZnsVx76TXjsGruDYiHh6Mvhx2cK",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "n8n SearXNG Credentials 教學：API URL 設定AI Agent 搜尋",
-            "content": "2026年4月25日 ... 6. 注意事項 · Public instance 不穩：production 建議自建 · format=json 要啟：SearXNG config 要允許JSON format API（部分public instance 關閉） · Rate ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQqceLPf1SWBBkXaqps9U9orUJ-8_WwuIjmyJbXwF1z3O4NFoxGKMQhuTU",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              6
-            ],
-            "score": 0.16666666666666666,
-            "category": "general",
-            "url": "https://moksaweb.com/n8n-searxng-credentials/",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "moksaweb.com",
-              "/n8n-searxng-credentials/",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1hEgvvxYe9AMLlTH29yh_XwQiEYcsf6PpNXIQzr6Cm0KbgdbZtTBVrj0UbfjCfiiDtYuuXEBMiFK5elxPVBWmCZCb6cilKggNcKUrEXWrbycVGBGC8CDbx4YtVIONHH47XzqSLGaM-tof4XdxJnrXUeaCodNXgcFAa2E0Mt55cFzKsOR2XDXN3lkSVgNhXac0b50A",
               "",
               "",
               ""
@@ -522,12 +522,12 @@
             ],
             "score": 0.16666666666666666,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVhbU7mttVxtVCWfICGeZllehvdONDo94C7zWMBRdozbK6cFLLiLxTb9toecpQoaaS_6baNs1dmlkr0Z_O2iCydO8S6vmGEM9mqUKUf099AIxjpG8It7KuEa-lAdnZHtxbTIdscFEmdBvBgZu9E-SGqvd90CGulsLNu2i7AmqP5Vrez-WmlZ2yR6o5ZJSFjmLXYdUNAjK3QqQ5ewQ",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1hZVKq9ez-zTX9lDRlxlfH77Js4g6P2BVI058i1bHNuWWQrO3MS9d1l99NS7VBh2GIu3jve_jk_NTAQRRW8yeXeP4fSDCb2ZAR565YcrrH-jco9qQ6zPmSp2UtPcOoj9-yEvQYkVd6ltTXx3IC3Jvzp_ng8xQo7Wf6f_Fhyb3_3hWNlF5x34ioUmycHueumWXYHi1-hknqmUMDgE",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVhbU7mttVxtVCWfICGeZllehvdONDo94C7zWMBRdozbK6cFLLiLxTb9toecpQoaaS_6baNs1dmlkr0Z_O2iCydO8S6vmGEM9mqUKUf099AIxjpG8It7KuEa-lAdnZHtxbTIdscFEmdBvBgZu9E-SGqvd90CGulsLNu2i7AmqP5Vrez-WmlZ2yR6o5ZJSFjmLXYdUNAjK3QqQ5ewQ",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1hZVKq9ez-zTX9lDRlxlfH77Js4g6P2BVI058i1bHNuWWQrO3MS9d1l99NS7VBh2GIu3jve_jk_NTAQRRW8yeXeP4fSDCb2ZAR565YcrrH-jco9qQ6zPmSp2UtPcOoj9-yEvQYkVd6ltTXx3IC3Jvzp_ng8xQo7Wf6f_Fhyb3_3hWNlF5x34ioUmycHueumWXYHi1-hknqmUMDgE",
               "",
               "",
               ""
@@ -558,12 +558,12 @@
             ],
             "score": 0.14285714285714285,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVhjvJn-9XBMTNi2SYmepIAsNUgDxkmsscOY0f1wkp-gsSabaLwElz_NKKBalOpWhW3TCi09DqVLX7gAO6Lv0IuQ-w0bk3Okye4PEPEIS6wd5b7FXdUEq50A4ILNEsqU13SVqII73X4wTyUw18fjosxUX6YH_AAOaz1ny8eWm0G1O2S0zJzNmhAg",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1hn7klau8H9hf1xvNbMUSe2y_T7gYzNgFgOAtnF3aEXJPmdHCSlu2g62AtcIocozFBW3o8IgPnkoSXZonD-8n-Z-Mgk3mhZUjfOnS00yCn963XKwlGZlgb6J9Md91c25uNdcI0MqjX3BxxAyz6C6b5K-liXAhyaK5kbMV1sDqNo2hti0q87JDCw",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVhjvJn-9XBMTNi2SYmepIAsNUgDxkmsscOY0f1wkp-gsSabaLwElz_NKKBalOpWhW3TCi09DqVLX7gAO6Lv0IuQ-w0bk3Okye4PEPEIS6wd5b7FXdUEq50A4ILNEsqU13SVqII73X4wTyUw18fjosxUX6YH_AAOaz1ny8eWm0G1O2S0zJzNmhAg",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1hn7klau8H9hf1xvNbMUSe2y_T7gYzNgFgOAtnF3aEXJPmdHCSlu2g62AtcIocozFBW3o8IgPnkoSXZonD-8n-Z-Mgk3mhZUjfOnS00yCn963XKwlGZlgb6J9Md91c25uNdcI0MqjX3BxxAyz6C6b5K-liXAhyaK5kbMV1sDqNo2hti0q87JDCw",
               "",
               "",
               ""
@@ -571,12 +571,12 @@
           },
           {
             "template": "default.html",
-            "title": "Self-Host SearXNG Docker with a Secure JSON API Endpoint",
-            "content": "2026年8月24日 ... How to Self-Host SearXNG with Docker, Redis, and a Secure Public JSON API · What You Need Before Starting Self-Host SearXNG Docker · Step 1.",
+            "title": "Discover the Magic of SearXNG Service and Empower Your Search ...",
+            "content": "2024年7月22日 ... This TypeScript-based service seamlessly interacts with the SearXNG search engine API, allowing you to perform searches and retrieve results in ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTE7JE2yjvbjqIHsG1WzSkCv7q9jPj8Ad4IeGILxkcRiMLediHSx4PGAJ65",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS9EYra-tvX3Z5mehWMFD6ocmlJjfhtEF9zRC7VVWglooIy8m1_hPUw1Qw",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -594,12 +594,12 @@
             ],
             "score": 0.125,
             "category": "general",
-            "url": "https://perlod.com/tutorials/self-host-searxng-docker-instance/",
+            "url": "https://dev.to/zand/discover-the-magic-of-searxng-service-and-empower-your-search-engine-api-87l",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "perlod.com",
-              "/tutorials/self-host-searxng-docker-instance/",
+              "dev.to",
+              "/zand/discover-the-magic-of-searxng-service-and-empower-your-search-engine-api-87l",
               "",
               "",
               ""
@@ -630,12 +630,48 @@
             ],
             "score": 0.125,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVhyT-yniKl8uvkAb6nee2ocAcowN7LsiUc-QnLuG_EvNvQQBiFmqZTqnCUrdA6rCuuNNewzSEb_44rnQAGHKDTNV3LEtARwFIbzMgO0ENKktUfznt5xZdNee2uFg6xbNFRR3-tOg5h24tomd8F_41GK2PruCrcIEg0WB3RDptdzmmxw2rZvdwQz3atHY5idhlwsGWnNJCYYVbEMR4AQ",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1h-X4R0TXxdYnjuYsTEX-nhJKZ_-ybKv0H9GpOl8lxhyaymcHWphk9d7YvuTZimk-TH4kLgrvgU1wJ6g_o4wKLUHpr7ZtNpQRqr4x70ljkjvJdq_MLVrWbZ17zvGPlNnfC50OSw8QGGmwyviakLD2eHJc0WPXSiQxpfL2spy119TFmGwZqEC2xw1mR6r6Sn219EUfZ55UyRuUww1OBg",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVhyT-yniKl8uvkAb6nee2ocAcowN7LsiUc-QnLuG_EvNvQQBiFmqZTqnCUrdA6rCuuNNewzSEb_44rnQAGHKDTNV3LEtARwFIbzMgO0ENKktUfznt5xZdNee2uFg6xbNFRR3-tOg5h24tomd8F_41GK2PruCrcIEg0WB3RDptdzmmxw2rZvdwQz3atHY5idhlwsGWnNJCYYVbEMR4AQ",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1h-X4R0TXxdYnjuYsTEX-nhJKZ_-ybKv0H9GpOl8lxhyaymcHWphk9d7YvuTZimk-TH4kLgrvgU1wJ6g_o4wKLUHpr7ZtNpQRqr4x70ljkjvJdq_MLVrWbZ17zvGPlNnfC50OSw8QGGmwyviakLD2eHJc0WPXSiQxpfL2spy119TFmGwZqEC2xw1mR6r6Sn219EUfZ55UyRuUww1OBg",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "SearXNG启用JSON格式API实现大模型应用联网搜索功能...",
+            "content": "编辑配置文件（路径通常为 /etc/searxng/settings.yml 或挂载卷对应位置）： · search: formats: - html - json # 添加此行 - rss # 可选 - atom # 可选 enable_api: true # 确保 API 启用",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "",
+            "publishedDate": "2025-07-14T03:07:36",
+            "pubdate": "2025-07-14 03:07:36",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              3
+            ],
+            "score": 0.3333333333333333,
+            "category": "general",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1gjNIviiUTTCNgWcg6TywC2gakRJiBKb8IPDI-zrCHfZfkGIxnssNIukKwMuupi8OKFNJ7ppR3Mc5bmf_GW_cxNqrKA9htFFjlJk8EztjfeXUjVTfhxFsf-f3n1H9mBMzGQEeyoMLFhDi8ceasqIvB17cpMdfOCkcn-vCEzB1GVDUcS7QbXPOhgAUOIh76nVePHpsDw",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1gjNIviiUTTCNgWcg6TywC2gakRJiBKb8IPDI-zrCHfZfkGIxnssNIukKwMuupi8OKFNJ7ppR3Mc5bmf_GW_cxNqrKA9htFFjlJk8EztjfeXUjVTfhxFsf-f3n1H9mBMzGQEeyoMLFhDi8ceasqIvB17cpMdfOCkcn-vCEzB1GVDUcS7QbXPOhgAUOIh76nVePHpsDw",
               "",
               "",
               ""
@@ -678,45 +714,9 @@
             ]
           },
           {
-            "template": "default.html",
-            "title": "SearXNG启用JSON格式API实现大模型应用联网搜索功能...",
-            "content": "编辑配置文件（路径通常为 /etc/searxng/settings.yml 或挂载卷对应位置）： · search: formats: - html - json # 添加此行 - rss # 可选 - atom # 可选 enable_api: true # 确保 API 启用",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "",
-            "publishedDate": "2025-07-14T03:07:36",
-            "pubdate": "2025-07-14 03:07:36",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              3
-            ],
-            "score": 0.3333333333333333,
-            "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVgjaY2BeEylnOM8ZTSRT7JQ-QLOt7SnbQMWIaJDv3nNUVCXxp2lV3Z_Gi9A0-UDtCjfQQMnosJWr4t9Ja-lnO0Rh0LNkxUzuXUatsQC_B3dZjrAUWZOdRZyB7vhHusIWqhaD84EkqDurjGoMWC8qjMuJMVZ5n-8HsI0t-cEevscPgCFn5Et162JmcqNt-SbIDLD0hAQ",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVgjaY2BeEylnOM8ZTSRT7JQ-QLOt7SnbQMWIaJDv3nNUVCXxp2lV3Z_Gi9A0-UDtCjfQQMnosJWr4t9Ja-lnO0Rh0LNkxUzuXUatsQC_B3dZjrAUWZOdRZyB7vhHusIWqhaD84EkqDurjGoMWC8qjMuJMVZ5n-8HsI0t-cEevscPgCFn5Et162JmcqNt-SbIDLD0hAQ",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
             "url": "https://s1.dev/docs/compatibility/searxng",
             "title": "SearXNG | Search1API Docs",
-            "content": "SearXNG Point a SearXNG instance URL at Search1API to keep using SearXNG's JSON search API, engine selection and …",
+            "content": "SearXNG Point a SearXNG instance URL at Search1API to keep using SearXNG's JSON search API, engine selection and …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -780,7 +780,7 @@
           {
             "url": "https://nolowiz.com/how-to-use-searxng-as-a-private-search-api-step-by-step-guide/",
             "title": "How to use SearXNG as a Private Search API – Step-by-Step Guide",
-            "content": "2026年2月6日 · To enable and use the API, first install and configure SearXNG, then add JSON support in settings. We need edit the …",
+            "content": "2026年2月6日 · To enable and use the API, first install and configure SearXNG, then add JSON support in settings. We need edit the …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -806,9 +806,45 @@
             "iframe_src": null
           },
           {
+            "template": "default.html",
+            "title": "Public Searxng instance that supports json? : r/Searx - Reddit",
+            "content": "2024年10月14日 ... I would like to use Searxng in Open WebUI but need an instance that supports json. Are there any public instances that support json ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              6
+            ],
+            "score": 0.16666666666666666,
+            "category": "general",
+            "url": "https://www.reddit.com/r/Searx/comments/1g3egc4/public_searxng_instance_that_supports_json/",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "www.reddit.com",
+              "/r/Searx/comments/1g3egc4/public_searxng_instance_that_supports_json/",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
             "url": "https://techpotions.com/lab/searxng-json-api-ai-grounding",
             "title": "SearXNG JSON API for LLM Grounding — techpotions",
-            "content": "2026年8月4日 · Use the SearXNG JSON API as a free, private grounding layer for AI agents. Practical integration with the resilience …",
+            "content": "2026年8月4日 · Use the SearXNG JSON API as a free, private grounding layer for AI agents. Practical integration with the resilience …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -832,42 +868,6 @@
             "category": "general",
             "publishedDate": null,
             "iframe_src": null
-          },
-          {
-            "template": "default.html",
-            "title": "Public Searxng instance that supports json? : r/Searx - Reddit",
-            "content": "2024年10月14日 ... I would like to use Searxng in Open WebUI but need an instance that supports json. Are there any public instances that support json ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              7
-            ],
-            "score": 0.14285714285714285,
-            "category": "general",
-            "url": "https://www.reddit.com/r/Searx/comments/1g3egc4/public_searxng_instance_that_supports_json/",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "www.reddit.com",
-              "/r/Searx/comments/1g3egc4/public_searxng_instance_that_supports_json/",
-              "",
-              "",
-              ""
-            ]
           },
           {
             "template": "default.html",
@@ -944,7 +944,7 @@
           {
             "url": "https://return42.github.io/searxng/dev/engines/json_engine.html",
             "title": "JSON Engine — SearXNG Documentation (2025.5.30+37d851fb2)",
-            "content": "The JSON engine is a generic engine with which it is possible to configure engines in the settings. Configuration ¶ Request: …",
+            "content": "The JSON engine is a generic engine with which it is possible to configure engines in the settings. Configuration ¶ Request: …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -1000,6 +1000,42 @@
               "https",
               "elysiatools.com",
               "/zh/docs/web-search",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "I Self-Hosted SearXNG as a Free SERP API. Here's the Honest Verdict",
+            "content": "2026年7月22日 ... Yes — SearXNG has a JSON output that works as a self-hosted SERP API, but it's off by default and you enable it in settings.yml by adding json ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              10
+            ],
+            "score": 0.1,
+            "category": "general",
+            "url": "https://apiserpent.com/blog/searxng-self-hosted-serp-api-tested",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "apiserpent.com",
+              "/blog/searxng-self-hosted-serp-api-tested",
               "",
               "",
               ""
@@ -1066,48 +1102,12 @@
             ],
             "score": 0.07692307692307693,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVjFH98YA51dnm3nL-EDMzQ-iYFrDAvL-KSzNQZUJ-XQSu9z0eLPEKYljH-q9oX8YQjMriEeeC0LqdCUeHIxYlTchnJQT477n54lMxSWJjUbfZIB691CsKK5M2bMoaG5OI-uOzX1skIXZdmqFCbV2nmtjna5WX6CwUIIIB6WdMdObKeXJ5qHz3DQTw7_jPoplxS1RXCg",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1jHTMl86MJQxKOz6TJntiLzJIKcD4iBXsaOX2wihubrEXPc6fZn3xCouqan0wzwZaKekbkUyj7mpSYZ6ikRDj1fyVJdTbIwfoLSr4HPljE3VRGZ9HlrU_3Av5DV_JEJJp1rZ6-28TiqS2a_zdwmoJg2RzyDtslZSRdO97dsA9aMCQuFxyte0jSBPxWocIgVXEOFXIDA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVjFH98YA51dnm3nL-EDMzQ-iYFrDAvL-KSzNQZUJ-XQSu9z0eLPEKYljH-q9oX8YQjMriEeeC0LqdCUeHIxYlTchnJQT477n54lMxSWJjUbfZIB691CsKK5M2bMoaG5OI-uOzX1skIXZdmqFCbV2nmtjna5WX6CwUIIIB6WdMdObKeXJ5qHz3DQTw7_jPoplxS1RXCg",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "I Self-Hosted SearXNG as a Free SERP API. Here's the Honest Verdict",
-            "content": "2026年7月22日 ... Yes — SearXNG has a JSON output that works as a self-hosted SERP API, but it's off by default and you enable it in settings.yml by adding json ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              16
-            ],
-            "score": 0.0625,
-            "category": "general",
-            "url": "https://apiserpent.com/blog/searxng-self-hosted-serp-api-tested",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "apiserpent.com",
-              "/blog/searxng-self-hosted-serp-api-tested",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1jHTMl86MJQxKOz6TJntiLzJIKcD4iBXsaOX2wihubrEXPc6fZn3xCouqan0wzwZaKekbkUyj7mpSYZ6ikRDj1fyVJdTbIwfoLSr4HPljE3VRGZ9HlrU_3Av5DV_JEJJp1rZ6-28TiqS2a_zdwmoJg2RzyDtslZSRdO97dsA9aMCQuFxyte0jSBPxWocIgVXEOFXIDA",
               "",
               "",
               ""
@@ -1138,12 +1138,12 @@
             ],
             "score": 0.05555555555555555,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVkXjwPXiOMXk9vkpxVVC68ehPykTR5_6tacc8sSD-Fcl65FlJYPI0G3cBrRhn1bMpmC2dD2d1Ck2PSZYnzxcMOY4ZuaMtDoJr2Pls_bUrC8yzOiROMQC_ErGLsr0e2UnYhigmruFAlvfw68erlqMbtiLBLz5XbfFV181HBCuDCfyjemcyjyQB",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1kXmoSKkowgRSXIAxrDl_L4Ik5epW3P1kVWPAIsLtnmXlrGR5tEtbIOqu_sGNkBnY24RibpWReK_oQs5HLzZowGxsbCdoiMqI7wfPIM1o9KB39-7Jf-YT6-5n5EpYcAqYFcjcQJgclNDJBPyBc2ZDnz-QKE169HgQZkwoZISanS2OtH9kqj0H",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVkXjwPXiOMXk9vkpxVVC68ehPykTR5_6tacc8sSD-Fcl65FlJYPI0G3cBrRhn1bMpmC2dD2d1Ck2PSZYnzxcMOY4ZuaMtDoJr2Pls_bUrC8yzOiROMQC_ErGLsr0e2UnYhigmruFAlvfw68erlqMbtiLBLz5XbfFV181HBCuDCfyjemcyjyQB",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1kXmoSKkowgRSXIAxrDl_L4Ik5epW3P1kVWPAIsLtnmXlrGR5tEtbIOqu_sGNkBnY24RibpWReK_oQs5HLzZowGxsbCdoiMqI7wfPIM1o9KB39-7Jf-YT6-5n5EpYcAqYFcjcQJgclNDJBPyBc2ZDnz-QKE169HgQZkwoZISanS2OtH9kqj0H",
               "",
               "",
               ""
@@ -1174,12 +1174,48 @@
             ],
             "score": 0.05263157894736842,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVkvapIJKh1lPABZaao7ljgihRcaM1R7mmLDOoiQbo24PYdjMV4WF7mi4pFTzLPaIkMiCxIa9nFoyFBXjKOcDvz-5YaVnRTI6c9nkL_OCHCyN2JAtm6Cl-cQ4lGS-vbkUz_DQm04CZvcNUsTtvZW7STn09GlqzuME719Sc3RajBsSo6pAK1Kmrtu-jlGvK2aSA1PMKQt5Tu7ePJ6q2m_R5I4nvZFLBsxez_8Nl0TE0uAs",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1kk2OP8IAO1IhkIQO9SDMIFdGhFfqsPtIgQxt84ndT8l5B6qu8XBSC5kAuOcLqNTN4bJlCHu-wtTkqEhVwlpZObWnAfeghzwvokY-usWSHGzXS8kVHXCsvKQLclFhEgr9kXPLSm2aMvQpFVK9NfImPcTbwip5Om6Q-XdS71RfL0cJi1Ud3Z5jPapzQOsWXn5SqJoCSAnUYMXXW0JwFCY-oxT6zDSb3f0H_WG3WE8q_w4",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVkvapIJKh1lPABZaao7ljgihRcaM1R7mmLDOoiQbo24PYdjMV4WF7mi4pFTzLPaIkMiCxIa9nFoyFBXjKOcDvz-5YaVnRTI6c9nkL_OCHCyN2JAtm6Cl-cQ4lGS-vbkUz_DQm04CZvcNUsTtvZW7STn09GlqzuME719Sc3RajBsSo6pAK1Kmrtu-jlGvK2aSA1PMKQt5Tu7ePJ6q2m_R5I4nvZFLBsxez_8Nl0TE0uAs",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1kk2OP8IAO1IhkIQO9SDMIFdGhFfqsPtIgQxt84ndT8l5B6qu8XBSC5kAuOcLqNTN4bJlCHu-wtTkqEhVwlpZObWnAfeghzwvokY-usWSHGzXS8kVHXCsvKQLclFhEgr9kXPLSm2aMvQpFVK9NfImPcTbwip5Om6Q-XdS71RfL0cJi1Ud3Z5jPapzQOsWXn5SqJoCSAnUYMXXW0JwFCY-oxT6zDSb3f0H_WG3WE8q_w4",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "SearXNG: A lightweight, open-source search engine API - LinkedIn",
+            "content": "2025年11月14日 ... A private search engine API with JSON/XML output , free, open-source, and lightweight enough for an old office PC? This is SearXNG. The key ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRTo5E7rNFsLgqwOKnuQ8VfKYMDUsn-wBTesZxAN-mVD8PKoLg-f4oUHYb0",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              9
+            ],
+            "score": 0.1111111111111111,
+            "category": "general",
+            "url": "https://www.linkedin.com/posts/ariyahidayat_a-private-search-engine-api-with-jsonxml-activity-7395174389408800768-o2mT",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "www.linkedin.com",
+              "/posts/ariyahidayat_a-private-search-engine-api-with-jsonxml-activity-7395174389408800768-o2mT",
               "",
               "",
               ""
@@ -1210,48 +1246,12 @@
             ],
             "score": 0.1111111111111111,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpViMp4A3xkOEUdZ6tXRHSK6Tu-SIUL30_21z-iUwqCX3o8DSVPm5Qh58w8TycFWgP_WElcRKgtuaUip1EJye8B26EBLMKpHHQ_5HzspEpmA89ax89XAHb8BxyAfTf8vOtljkg2nDbEayvF31mbdk6jPDrC-_4TbGhUSqfFhEZZCQs",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1iNltFQ5_D8a7ymVLWw7RtSDx9YdItXIG10D6MFzbPUGmz0j1VGNo2jPGLNGRYzD-yBhH-KUkQJgQg0GnXudgzFQ38AIGPPoC67dV8UXwNe3cd4U0zNtJ-EpRSeKURZ-AC_t7IeC7nx62GYllQPMVtSpS33BDc4PuSaf8VtrCRwQ",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpViMp4A3xkOEUdZ6tXRHSK6Tu-SIUL30_21z-iUwqCX3o8DSVPm5Qh58w8TycFWgP_WElcRKgtuaUip1EJye8B26EBLMKpHHQ_5HzspEpmA89ax89XAHb8BxyAfTf8vOtljkg2nDbEayvF31mbdk6jPDrC-_4TbGhUSqfFhEZZCQs",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "SearXNG Documentation (2026.12.1+21ec6283b)",
-            "content": "JSON Engine · 500px · Alpine Linux Packages · Anna's Archive · Arch Linux · arXiv ... Search API · Plugins · Answerers · Translation · Makefile & ./manage · reST ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTjfAn7cX_8r6RVgCqamitYT4ZEyMi0Y2cQpWxsmxeZmHsgeXw68Rq6uH3U",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              10
-            ],
-            "score": 0.1,
-            "category": "general",
-            "url": "https://searxng.org/",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "searxng.org",
-              "/",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1iNltFQ5_D8a7ymVLWw7RtSDx9YdItXIG10D6MFzbPUGmz0j1VGNo2jPGLNGRYzD-yBhH-KUkQJgQg0GnXudgzFQ38AIGPPoC67dV8UXwNe3cd4U0zNtJ-EpRSeKURZ-AC_t7IeC7nx62GYllQPMVtSpS33BDc4PuSaf8VtrCRwQ",
               "",
               "",
               ""
@@ -1282,48 +1282,12 @@
             ],
             "score": 0.1,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVidC6ftnvHRAo3lI9SPm5IlGvYRR4eVa9upl-TtDXGRPZygrbSiMg6VRYR9MDdfNuwbbmcffq8bvvR1erXvlN2ng5I8VDbBSlVuf__HuQI-fDUHzm8MU9kMhQ2f2BR5focTPIiUXD0AUKc3kDSIbX0nV1hPK36ltPs8ry7Td0td5eXEAjcQEF7TEnfYguqaGjLF8lUt1-1q28L2u2X-BdUtpu5qVup8A5VBNug2BykI_enmc_CQ",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1iR2q1rWN7nYA83fPQAImLA28-W9BVf6vSuk8WQNm_GIQDmjjV6bRR7nKX5SRxGvv44s6CElSya4TwqYQsv4jzX3ROaR8LYSuhLkVVSX--_Ny7VQaDSv4NG_Wfc5a9ut4dLRYOQDITS-WgGCLHrgyFYfSgpPiZW6AXLjS1c1oSL9dNYKJVX4tjiiM6B3ogxVB99kmkAm4cqAVcX1sD12jRBEBZif3n-sQMqHkuChErkNby2emBg",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVidC6ftnvHRAo3lI9SPm5IlGvYRR4eVa9upl-TtDXGRPZygrbSiMg6VRYR9MDdfNuwbbmcffq8bvvR1erXvlN2ng5I8VDbBSlVuf__HuQI-fDUHzm8MU9kMhQ2f2BR5focTPIiUXD0AUKc3kDSIbX0nV1hPK36ltPs8ry7Td0td5eXEAjcQEF7TEnfYguqaGjLF8lUt1-1q28L2u2X-BdUtpu5qVup8A5VBNug2BykI_enmc_CQ",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "Discover the Magic of SearXNG Service and Empower Your Search ...",
-            "content": "2024年7月22日 ... This TypeScript-based service seamlessly interacts with the SearXNG search engine API, allowing you to perform searches and retrieve results in ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS9EYra-tvX3Z5mehWMFD6ocmlJjfhtEF9zRC7VVWglooIy8m1_hPUw1Qw",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              11
-            ],
-            "score": 0.09090909090909091,
-            "category": "general",
-            "url": "https://dev.to/zand/discover-the-magic-of-searxng-service-and-empower-your-search-engine-api-87l",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "dev.to",
-              "/zand/discover-the-magic-of-searxng-service-and-empower-your-search-engine-api-87l",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1iR2q1rWN7nYA83fPQAImLA28-W9BVf6vSuk8WQNm_GIQDmjjV6bRR7nKX5SRxGvv44s6CElSya4TwqYQsv4jzX3ROaR8LYSuhLkVVSX--_Ny7VQaDSv4NG_Wfc5a9ut4dLRYOQDITS-WgGCLHrgyFYfSgpPiZW6AXLjS1c1oSL9dNYKJVX4tjiiM6B3ogxVB99kmkAm4cqAVcX1sD12jRBEBZif3n-sQMqHkuChErkNby2emBg",
               "",
               "",
               ""
@@ -1354,12 +1318,12 @@
             ],
             "score": 0.09090909090909091,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpViuGRYatxlZJweKqCoEeioDH8u3aWVMDYtJkboLYBvga49eMm-C5k20iuCLaiYlXZvNPR43wy7UM6vuFzs9g_h4E_aklp7atAJG4FH70HFUWcAmYP6K8dyo496AHu1iLKzFBrz6ARWSaPDXkZnBYHZ0q_Dw",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1igTtz01vmmMFA9xWMZcDF5Gp6tP88Y74wv4boz-cz_Kb2YiR2AG58ddAiwtJ7rc_kEOlJjyC-xLdutcLduhQjYfrnfSf38BBE3J6yYogYqmqpn-P4DKgEjpX9SrEkN2e6RRsPXMGZaijfIuH7Hnqn9VmDA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpViuGRYatxlZJweKqCoEeioDH8u3aWVMDYtJkboLYBvga49eMm-C5k20iuCLaiYlXZvNPR43wy7UM6vuFzs9g_h4E_aklp7atAJG4FH70HFUWcAmYP6K8dyo496AHu1iLKzFBrz6ARWSaPDXkZnBYHZ0q_Dw",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1igTtz01vmmMFA9xWMZcDF5Gp6tP88Y74wv4boz-cz_Kb2YiR2AG58ddAiwtJ7rc_kEOlJjyC-xLdutcLduhQjYfrnfSf38BBE3J6yYogYqmqpn-P4DKgEjpX9SrEkN2e6RRsPXMGZaijfIuH7Hnqn9VmDA",
               "",
               "",
               ""
@@ -1367,12 +1331,12 @@
           },
           {
             "template": "default.html",
-            "title": "SearXNG - Control Plane",
-            "content": "The JSON API is the reason this template exists. GET /search?q=...&format=json returns merged web results as JSON with no API key, no per-query bill ...",
+            "title": "OpenSERP vs SearXNG | Metasearch Frontend vs SERP API",
+            "content": "2026年10月22日 ... SearXNG offers a search interface with optional JSON output. OpenSERP offers structured SERP JSON for Both support JSON. Choose by the interface ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSnD5VOP94Hmf_bYZejupjVJp3e6d2c0ReIIOmRbHL0_o-xLovYxFCrcsvR",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS8kA9h6c60IM1RNVk5FRzoZBYhqy9bjAFXnSEC6Zq3M0FAY1E4hueL0_4",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -1390,12 +1354,12 @@
             ],
             "score": 0.08333333333333333,
             "category": "general",
-            "url": "https://docs.controlplane.com/template-catalog/templates/searxng",
+            "url": "https://openserp.org/comparisons/searxng/",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "docs.controlplane.com",
-              "/template-catalog/templates/searxng",
+              "openserp.org",
+              "/comparisons/searxng/",
               "",
               "",
               ""
@@ -1426,12 +1390,12 @@
             ],
             "score": 0.08333333333333333,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVi4veFyr-Fpxkpokn0Wwl2Id8fbY3M2r3d4MRL3BgWPdIrGKg9HwQVoBfEJlYmfVofboGTY1Dd7EClsLvhWYMw9uefYcQNpx3caIqTQUN6Y09A83ZeEDC2JJ4UiCljPeJJEOMCwx68210-E2Un_CKRtbNs3OjBX0r3X0KbLcMu4jJvkuOKjJZ1GK-JicFG7gH",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1ixCyLYMB7SWw5vdLma5P_Kw9tCJCqboOLqJhhTTfGIwZsRHFXGkYMYj2HnnXITcC31KwgIAVDhM6f3W7-nke4arklnLbrr2iBQYxB2Y2TTb2bg076szuUkwRc7-wNxra5AHEcuIwp8515y5PtMqfN2-GX3zMk0xxHeG6JwZy5W90yDwH23WSKUDTu16_wcUM",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVi4veFyr-Fpxkpokn0Wwl2Id8fbY3M2r3d4MRL3BgWPdIrGKg9HwQVoBfEJlYmfVofboGTY1Dd7EClsLvhWYMw9uefYcQNpx3caIqTQUN6Y09A83ZeEDC2JJ4UiCljPeJJEOMCwx68210-E2Un_CKRtbNs3OjBX0r3X0KbLcMu4jJvkuOKjJZ1GK-JicFG7gH",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1ixCyLYMB7SWw5vdLma5P_Kw9tCJCqboOLqJhhTTfGIwZsRHFXGkYMYj2HnnXITcC31KwgIAVDhM6f3W7-nke4arklnLbrr2iBQYxB2Y2TTb2bg076szuUkwRc7-wNxra5AHEcuIwp8515y5PtMqfN2-GX3zMk0xxHeG6JwZy5W90yDwH23WSKUDTu16_wcUM",
               "",
               "",
               ""
@@ -1475,12 +1439,12 @@
           },
           {
             "template": "default.html",
-            "title": "OpenSERP vs SearXNG | Metasearch Frontend vs SERP API",
-            "content": "2026年10月22日 ... SearXNG offers a search interface with optional JSON output. OpenSERP offers structured SERP JSON for Both support JSON. Choose by the interface ...",
+            "title": "n8n SearXNG Credentials 教學：API URL 設定AI Agent 搜尋",
+            "content": "2026年4月25日 ... 6. 注意事項 · Public instance 不穩：production 建議自建 · format=json 要啟：SearXNG config 要允許JSON format API（部分public instance 關閉） · Rate ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS8kA9h6c60IM1RNVk5FRzoZBYhqy9bjAFXnSEC6Zq3M0FAY1E4hueL0_4",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQqceLPf1SWBBkXaqps9U9orUJ-8_WwuIjmyJbXwF1z3O4NFoxGKMQhuTU",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -1498,12 +1462,12 @@
             ],
             "score": 0.07142857142857142,
             "category": "general",
-            "url": "https://openserp.org/comparisons/searxng/",
+            "url": "https://moksaweb.com/n8n-searxng-credentials/",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "openserp.org",
-              "/comparisons/searxng/",
+              "moksaweb.com",
+              "/n8n-searxng-credentials/",
               "",
               "",
               ""
@@ -1534,12 +1498,12 @@
             ],
             "score": 0.07142857142857142,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVjVLCoCu96oe66MPLJHMuiUxjlySXFWXFSm_nMdXdjNeySyg1gIhP0U7mx7PakA0RDgleEjAG-CqZ6TeTk8slcF3ZIgieZuBajKEPoYhMdIv96MLFbwX6G8Aklp3GAf1sj5uvhaAYv4cWtF5tLJi3PrLf-9xi6o61h99mf65Ggk2Z4vG4WEoqCdLoGrhKwr-DCNn40emYgm1sTub26JNiAw",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1jTx622K030SHfTWY4WtgV5COzaUNTk4lpd0gLft993yahD377Ijnvs79lZA9kCGLxqle6uXPrlfCK4AskomTB6KFunltdP2oG2LO3mCa2jwveeSO_0Qie_T2lwYGuc3DHaKPXT_GA7hT-3rQKhyLbmPC2J2LriKLjQwXPjgsLAUW-_PVjxu5Rb-8AELLm4GW_gO8aAHS1R8OekGUOWVmBw",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVjVLCoCu96oe66MPLJHMuiUxjlySXFWXFSm_nMdXdjNeySyg1gIhP0U7mx7PakA0RDgleEjAG-CqZ6TeTk8slcF3ZIgieZuBajKEPoYhMdIv96MLFbwX6G8Aklp3GAf1sj5uvhaAYv4cWtF5tLJi3PrLf-9xi6o61h99mf65Ggk2Z4vG4WEoqCdLoGrhKwr-DCNn40emYgm1sTub26JNiAw",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1jTx622K030SHfTWY4WtgV5COzaUNTk4lpd0gLft993yahD377Ijnvs79lZA9kCGLxqle6uXPrlfCK4AskomTB6KFunltdP2oG2LO3mCa2jwveeSO_0Qie_T2lwYGuc3DHaKPXT_GA7hT-3rQKhyLbmPC2J2LriKLjQwXPjgsLAUW-_PVjxu5Rb-8AELLm4GW_gO8aAHS1R8OekGUOWVmBw",
               "",
               "",
               ""
@@ -1547,12 +1511,12 @@
           },
           {
             "template": "default.html",
-            "title": "SearXNG: A lightweight, open-source search engine API - LinkedIn",
-            "content": "2025年11月14日 ... A private search engine API with JSON/XML output , free, open-source, and lightweight enough for an old office PC? This is SearXNG. The key ...",
+            "title": "Self-Host SearXNG Docker with a Secure JSON API Endpoint",
+            "content": "2026年8月24日 ... How to Self-Host SearXNG with Docker, Redis, and a Secure Public JSON API · What You Need Before Starting Self-Host SearXNG Docker · Step 1.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRTo5E7rNFsLgqwOKnuQ8VfKYMDUsn-wBTesZxAN-mVD8PKoLg-f4oUHYb0",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTE7JE2yjvbjqIHsG1WzSkCv7q9jPj8Ad4IeGILxkcRiMLediHSx4PGAJ65",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -1570,84 +1534,12 @@
             ],
             "score": 0.06666666666666667,
             "category": "general",
-            "url": "https://www.linkedin.com/posts/ariyahidayat_a-private-search-engine-api-with-jsonxml-activity-7395174389408800768-o2mT",
+            "url": "https://perlod.com/tutorials/self-host-searxng-docker-instance/",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "www.linkedin.com",
-              "/posts/ariyahidayat_a-private-search-engine-api-with-jsonxml-activity-7395174389408800768-o2mT",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "Self-Host SearXNG Docker with a Secure JSON API Endpoint | PerLod ...",
-            "content": "The formats list must include json if you want the API to work.",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/KI3GKREMj2_XnHv_4rjSRUy8C76sWxUCe93gFV6httA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kcy5w/ZXJsb2QuY29tL2Js/b2cvMTc4NzU3NTM0/NTQ4Ny0wZXRkNG5q/di53ZWJw",
-            "publishedDate": "2026-08-24T12:42:37",
-            "pubdate": "2026-08-24 12:42:37",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              15
-            ],
-            "score": 0.06666666666666667,
-            "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVjoyRKVN0vQaW826Q_lg6ykC92GTBoYka5JngZqpSTQT31nwQ_AN3uS3yJvgCmDnaIiRshZaQPZN1OK9LkxGKBnCo5FTnsLycI4euBnwavCfP5QRSlM74OcJgpYRnoLoqWN3pNrJ7C457ldhhsS4TqrFK9BJTPYbrUkamUytkbZ90A3_k-uTGIYuzWg-F3_5f88PtAw",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVjoyRKVN0vQaW826Q_lg6ykC92GTBoYka5JngZqpSTQT31nwQ_AN3uS3yJvgCmDnaIiRshZaQPZN1OK9LkxGKBnCo5FTnsLycI4euBnwavCfP5QRSlM74OcJgpYRnoLoqWN3pNrJ7C457ldhhsS4TqrFK9BJTPYbrUkamUytkbZ90A3_k-uTGIYuzWg-F3_5f88PtAw",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "Run SearxNG Locally To Keep Your AI Data Private & Free 🚀 — ...",
-            "content": "…search engine that aggregates results from multiple providers (Google, Bing, Brave, Wikipedia, etc.) and gives you a clean, customizable JSON API.",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/WnldGsht9p_DqP_c5MiDQ9C_EvmNotaweZJ9g7iEM_w/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9taXJv/Lm1lZGl1bS5jb20v/MSpnMnB6UzYzMUpa/S2Rub3dmQzBtd0Nn/LnBuZw",
-            "publishedDate": "2025-06-19T20:25:08",
-            "pubdate": "2025-06-19 20:25:08",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              16
-            ],
-            "score": 0.0625,
-            "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVj2ND8YZ7Jx8abYznhzdsBmTX6_F-AmwPPOwCLzrio-LIN1LW7tu1qSkjgMZRT86YctPVEEy6VWUUGZtif0ycSph21awDOIl6Gu6hspYMG9VnqKWRflCbx7KzcZvXJCrC8DaQdTBm03QamM0a7t0l71eYZ6mTt6ELfOROeRwMwuTXvUpxpp_6bBO488It2cxaixLyFW8z_hPL3idSHhlq1oBmTyyvnNFOJ6_-7Zz1mf_gP4eoWgtC0ikP64uFEZvwESgEYvVUmvVomScbzIY2ALQnV9RAFQo",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVj2ND8YZ7Jx8abYznhzdsBmTX6_F-AmwPPOwCLzrio-LIN1LW7tu1qSkjgMZRT86YctPVEEy6VWUUGZtif0ycSph21awDOIl6Gu6hspYMG9VnqKWRflCbx7KzcZvXJCrC8DaQdTBm03QamM0a7t0l71eYZ6mTt6ELfOROeRwMwuTXvUpxpp_6bBO488It2cxaixLyFW8z_hPL3idSHhlq1oBmTyyvnNFOJ6_-7Zz1mf_gP4eoWgtC0ikP64uFEZvwESgEYvVUmvVomScbzIY2ALQnV9RAFQo",
+              "perlod.com",
+              "/tutorials/self-host-searxng-docker-instance/",
               "",
               "",
               ""
@@ -1674,16 +1566,52 @@
             "open_group": false,
             "close_group": false,
             "positions": [
-              17
+              15
             ],
-            "score": 0.058823529411764705,
+            "score": 0.06666666666666667,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVkEpoXf2bwVmTBSV7rNHEa588enQj80Ga9UeWz7g0jR7adpyuOpqcwgLLFEC9eq_d9_3WPlJNGl7OwCpiKCBq6ZdVzK6iS3fRrM-__NREgpDM40PklnkIUfY_qA4GLDgBznkOP6O0OcahraEenMQkB7veW2qhZNt1KnPtOi9UNBIP3VH-tM2ZSM4GqdUmbpD_qVnVAw",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1jh04YA_wgM5Tu0NpegoTNippejXBfcVzbjayeMFKImca3WKm5k5en0Mu0iUzqgI1ISWVAgc_8UCI8PZWc5t7uSmD2bVGOl6APW5FXbPiPQTaOOmPW2FVaPLc0RYM9m2zT-L80huucdqOiLNfB0nLRn2wL-NAw4E8a1TGuwPBVFmVDjmLHSB-uqYZEKajFf9ss5mOCQ",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVkEpoXf2bwVmTBSV7rNHEa588enQj80Ga9UeWz7g0jR7adpyuOpqcwgLLFEC9eq_d9_3WPlJNGl7OwCpiKCBq6ZdVzK6iS3fRrM-__NREgpDM40PklnkIUfY_qA4GLDgBznkOP6O0OcahraEenMQkB7veW2qhZNt1KnPtOi9UNBIP3VH-tM2ZSM4GqdUmbpD_qVnVAw",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1jh04YA_wgM5Tu0NpegoTNippejXBfcVzbjayeMFKImca3WKm5k5en0Mu0iUzqgI1ISWVAgc_8UCI8PZWc5t7uSmD2bVGOl6APW5FXbPiPQTaOOmPW2FVaPLc0RYM9m2zT-L80huucdqOiLNfB0nLRn2wL-NAw4E8a1TGuwPBVFmVDjmLHSB-uqYZEKajFf9ss5mOCQ",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "Self-Host SearXNG Docker with a Secure JSON API Endpoint | PerLod ...",
+            "content": "The formats list must include json if you want the API to work.",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://imgs.search.brave.com/KI3GKREMj2_XnHv_4rjSRUy8C76sWxUCe93gFV6httA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kcy5w/ZXJsb2QuY29tL2Js/b2cvMTc4NzU3NTM0/NTQ4Ny0wZXRkNG5q/di53ZWJw",
+            "publishedDate": "2026-08-24T12:42:37",
+            "pubdate": "2026-08-24 12:42:37",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              16
+            ],
+            "score": 0.0625,
+            "category": "general",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1j8RYiVZlTwCZxTC9AT1GfDDpv64JqZ2Y1pXYOOLfWPEBZrNk9dRgUHS_87zwmBTkaPAxdcH33bZdS-pKYGaM9pclle9Bar7BK5I7Qt7zze6emM8iBWKZno8TXtSGelBcW8cEscGPYG7skLgYLVsU9lrc-ifow--Fy5fRr-zi44NR3kINT0LZoDQiBfOBrn1_O0QpBA",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1j8RYiVZlTwCZxTC9AT1GfDDpv64JqZ2Y1pXYOOLfWPEBZrNk9dRgUHS_87zwmBTkaPAxdcH33bZdS-pKYGaM9pclle9Bar7BK5I7Qt7zze6emM8iBWKZno8TXtSGelBcW8cEscGPYG7skLgYLVsU9lrc-ifow--Fy5fRr-zi44NR3kINT0LZoDQiBfOBrn1_O0QpBA",
               "",
               "",
               ""
@@ -1710,9 +1638,9 @@
             "open_group": false,
             "close_group": false,
             "positions": [
-              18
+              17
             ],
-            "score": 0.05555555555555555,
+            "score": 0.058823529411764705,
             "category": "general",
             "url": "https://forum.cloudron.io/topic/12201/openwebui-has-an-option-for-a-searxng-api-key",
             "engine": "google cse",
@@ -1727,12 +1655,84 @@
           },
           {
             "template": "default.html",
-            "title": "not returning json results, only html #3542 - searxng - GitHub",
-            "content": "2024年6月6日 ... Setup searxng via docker compose. Enable json within settings.yml (search: formats: - json), restart docker container. Try to get json results ...",
+            "title": "Run SearxNG Locally To Keep Your AI Data Private & Free 🚀 — ...",
+            "content": "…search engine that aggregates results from multiple providers (Google, Bing, Brave, Wikipedia, etc.) and gives you a clean, customizable JSON API.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRNskR4Yrgjac71iV1-NAbwl5LMtRzMt4m39i_f8zO3b9x4oHyz6y6iBoMs",
+            "thumbnail": "https://imgs.search.brave.com/WnldGsht9p_DqP_c5MiDQ9C_EvmNotaweZJ9g7iEM_w/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9taXJv/Lm1lZGl1bS5jb20v/MSpnMnB6UzYzMUpa/S2Rub3dmQzBtd0Nn/LnBuZw",
+            "publishedDate": "2025-06-19T20:25:08",
+            "pubdate": "2025-06-19 20:25:08",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              17
+            ],
+            "score": 0.058823529411764705,
+            "category": "general",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1kCOiwyOx_-xxWYeWA4QTqg-a3rB7OWj_eHaf374gTOwXDMaKfgyTro8X0W4_wH27ao9IiPOy8uHWHJEI637sBGpEcm7sqROMugyp0p2GxcWEGoqRuUxsSIm5tzZ_Qder-Ca3nwflQrOMh5Mv9Av8isVbcxshFV1hbHInvwS7K880LkvloZhXOGtRB-MZu_47eihG1FYvfulCsK5HUB1DTn-GQrG9FWxeX5PrBXXCqRLw8YVRxnKl_EgCSaOX4Uj1Ul97NNF53W4Q0yl0y0IWnD62-Tdt_gQ",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1kCOiwyOx_-xxWYeWA4QTqg-a3rB7OWj_eHaf374gTOwXDMaKfgyTro8X0W4_wH27ao9IiPOy8uHWHJEI637sBGpEcm7sqROMugyp0p2GxcWEGoqRuUxsSIm5tzZ_Qder-Ca3nwflQrOMh5Mv9Av8isVbcxshFV1hbHInvwS7K880LkvloZhXOGtRB-MZu_47eihG1FYvfulCsK5HUB1DTn-GQrG9FWxeX5PrBXXCqRLw8YVRxnKl_EgCSaOX4Uj1Ul97NNF53W4Q0yl0y0IWnD62-Tdt_gQ",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "SearXNG - Control Plane",
+            "content": "The JSON API is the reason this template exists. GET /search?q=...&format=json returns merged web results as JSON with no API key, no per-query bill ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSnD5VOP94Hmf_bYZejupjVJp3e6d2c0ReIIOmRbHL0_o-xLovYxFCrcsvR",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              18
+            ],
+            "score": 0.05555555555555555,
+            "category": "general",
+            "url": "https://docs.controlplane.com/template-catalog/templates/searxng",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "docs.controlplane.com",
+              "/template-catalog/templates/searxng",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "Something brokes SearXNG search api when i choose json format ...",
+            "content": "2023年6月17日 ... Description ... What happened? ... Now if you try to query the search api with curl \"http://localhost:8080/search?q=test&categories=videos&format= ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRTwOTbVHXwPLAE1GGOQcpWuQ_7I57aHjei-eCOaXNQ1ZfUBKYF6E5UDJB3",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -1750,12 +1750,12 @@
             ],
             "score": 0.05263157894736842,
             "category": "general",
-            "url": "https://github.com/searxng/searxng/discussions/3542",
+            "url": "https://github.com/searxng/searxng/issues/2505",
             "engine": "google cse",
             "parsed_url": [
               "https",
               "github.com",
-              "/searxng/searxng/discussions/3542",
+              "/searxng/searxng/issues/2505",
               "",
               "",
               ""
@@ -1763,12 +1763,12 @@
           },
           {
             "template": "default.html",
-            "title": "SearXNG credentials | Nodes - n8n Docs",
-            "content": "2026年10月28日 ... API URL: The URL of the SearXNG instance you want to connect to. Refer to SearXNG's Administrator documentation for more information about ...",
+            "title": "searx_search | langchain_community - LangChain Reference",
+            "content": "SearxNG is a privacy-friendly free metasearch engine that aggregates results from multiple search engines <https://docs.searxng.org/admin/engines/ ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcR_YXR4hgMSvSvju3jsU_sSST1c0wBzsIHy8DpRrNCarbYvdo4pAiwUD1sp",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQWgdNdHNYc3QOsZB92Ejl60lavscTbHAeTK5fgRMvAAhv2LsbzinWFkT4",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -1786,12 +1786,12 @@
             ],
             "score": 0.05,
             "category": "general",
-            "url": "https://docs.n8n.io/integrations/builtin/credentials/searxng",
+            "url": "https://reference.langchain.com/python/langchain-community/utilities/searx_search",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "docs.n8n.io",
-              "/integrations/builtin/credentials/searxng",
+              "reference.langchain.com",
+              "/python/langchain-community/utilities/searx_search",
               "",
               "",
               ""
@@ -1799,14 +1799,14 @@
           },
           {
             "template": "default.html",
-            "title": "r/Searx on Reddit: Public Searxng instance that supports json?",
-            "content": "Notice the &format=json, that's the important part",
+            "title": "SearXNG : donner des yeux sur le web à ses agents IA - askem",
+            "content": "Son API JSON native retourne des résultats structurés (titre, URL, extrait) directement exploitables par un pipeline RAG ou un agent conversationnel.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/wlUHS6rAfkBvTMBlpd9224pTeSJrVlF9CBsoYt_CtMg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zaGFy/ZS5yZWRkLml0L3By/ZXZpZXcvcG9zdC8x/ZzNlZ2M0",
-            "publishedDate": "2024-10-14T12:24:51",
-            "pubdate": "2024-10-14 12:24:51",
+            "thumbnail": "https://imgs.search.brave.com/Q3w5bl1XQb4-LxkcMXuc6dyki0KhnolWtxQzd1rZz6E/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc2tl/bS5ldS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNi8wNC9zdWpl/dC1hc2tlbS0yMDI2/LTA0LTA0Yi5wbmc",
+            "publishedDate": "2026-04-07T10:24:33",
+            "pubdate": "2026-04-07 10:24:33",
             "length": null,
             "views": "",
             "author": "",
@@ -1822,12 +1822,12 @@
             ],
             "score": 0.05,
             "category": "general",
-            "url": "http:///go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVk-VSbCwicVTJmXTf2dA28Av30ByX3CN9x-h-pw2dMI_oOKlg7_pyyhhHSo4O9Z__a3Qb5ot7vc9tVqmBeF-wtFIG2Jb-mhNRpvTgcL51p-XrT5_VuKo5DnCn0sH0F7h3wCPrS6M0vUrX3GtX4lE-YNT8nXz9TRXEDiCSB9qytmzsgaM-HTgDF5H1x_8O9WQyeuimoAG1Xu6KvEkyrVjv1aOn8lMSEE3IdK0S8xOU-AE",
+            "url": "http:///go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1k6lfEbn2-SonxSV2apZ-bd7IbIw-m7R64C1kmOVzUJF4d9EZxh3g7D6pGMrVu7gzdn4nfhjXOBOty_kM294HZrYmVHr5ay66Dc-kuC273S5EkIhmlwDoq7vTefrCMluqqSeMCUCVkQaC_ohWmdIznh1WZifSqHoHGOvW9VDePBjWbHUaZIFcFmosC6eTjn9CzbPM6i_Zs7zJALJ3xLRLzG_jaj1PMgE",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AX-Pm4_ssYuRaxDiOAES78UNthAOzwO0c_wLoVpVk-VSbCwicVTJmXTf2dA28Av30ByX3CN9x-h-pw2dMI_oOKlg7_pyyhhHSo4O9Z__a3Qb5ot7vc9tVqmBeF-wtFIG2Jb-mhNRpvTgcL51p-XrT5_VuKo5DnCn0sH0F7h3wCPrS6M0vUrX3GtX4lE-YNT8nXz9TRXEDiCSB9qytmzsgaM-HTgDF5H1x_8O9WQyeuimoAG1Xu6KvEkyrVjv1aOn8lMSEE3IdK0S8xOU-AE",
+              "/go/v1/AZai573Aw749axD4QAFPi7vU5BHKH0bj4aUXAKE1k6lfEbn2-SonxSV2apZ-bd7IbIw-m7R64C1kmOVzUJF4d9EZxh3g7D6pGMrVu7gzdn4nfhjXOBOty_kM294HZrYmVHr5ay66Dc-kuC273S5EkIhmlwDoq7vTefrCMluqqSeMCUCVkQaC_ohWmdIznh1WZifSqHoHGOvW9VDePBjWbHUaZIFcFmosC6eTjn9CzbPM6i_Zs7zJALJ3xLRLzG_jaj1PMgE",
               "",
               "",
               ""
@@ -1838,16 +1838,16 @@
         "corrections": [],
         "infoboxes": [],
         "suggestions": [
-          "searxng public api",
-          "searxng api key",
-          "searxng api url",
-          "searxng api",
-          "searx browser",
-          "searxng json 403",
           "searxng install",
+          "searxng json response",
+          "searxng json 403",
+          "searxng api url",
           "searxng format json forbidden",
           "searxng json api github",
-          "searxng json response"
+          "searx browser",
+          "searxng public api",
+          "searxng api",
+          "searxng api key"
         ],
         "unresponsive_engines": [
           [
@@ -1866,7 +1866,7 @@
           {
             "url": "https://docs.firecrawl.dev/contributing/self-host",
             "title": "Self-hosting Firecrawl",
-            "content": "Our recommendation: self-host when source access or infrastructure control is worth the operational work. If you want the fastest supported path to production, start with Firecrawl Cloud.",
+            "content": "Self-host Firecrawl with Docker Compose, verify a local scrape, understand open-source limits, and prepare the stack for production.",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -1912,8 +1912,8 @@
             "priority": "",
             "engines": [
               "bing",
-              "google cse",
-              "duckduckgo"
+              "duckduckgo",
+              "google cse"
             ],
             "positions": [
               2,
@@ -2018,7 +2018,7 @@
           {
             "url": "https://docs.firecrawl.dev/contributing/guide",
             "title": "Contributor setup for Firecrawl",
-            "content": "Self-host a pinned release when you want a stable Docker Compose baseline on your own infrastructure. Use Firecrawl Cloud when …",
+            "content": "Self-host a pinned release when you want a stable Docker Compose baseline on your own infrastructure. Use Firecrawl Cloud when …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -2082,7 +2082,7 @@
           {
             "url": "https://www.firecrawl.dev/",
             "title": "Firecrawl | Knowledge Infrastructure for AI Agents",
-            "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our …",
+            "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -2110,7 +2110,7 @@
           {
             "template": "default.html",
             "title": "FireCrawl/SELF_HOST.md at main · tscommunity/FireCrawl",
-            "content": "Solution: Ensure that the Firecrawl service is running by checking the Docker container status. Verify that the PORT and HOST settings in your .env file are correct and that no other service is using the same port. Check the network configuration to ensure that the host is accessible from the client making the API request.",
+            "content": "Self-hosting Firecrawl is ideal for those who need full control over their scraping and data processing environments but comes with the trade-off of additional maintenance and configuration efforts.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
@@ -2159,8 +2159,8 @@
             "metadata": "",
             "priority": "",
             "engines": [
-              "google cse",
-              "duckduckgo"
+              "duckduckgo",
+              "google cse"
             ],
             "open_group": false,
             "close_group": false,
@@ -2206,12 +2206,12 @@
             ],
             "score": 1.0,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9gA053S5Qj2AhGvxC-56T7cy2ezjY6QPQJzxruknlmGpQeK8jcvs5GxwDc3SgLDV_SiNeOpO8aGvy9lSTZuHPlhSVvaa8KRUpxyZEzeVjdMcE40_ubReIyqep9SSnv-fFNyU3zZuP1TFrzF8yK8a_c1nXqmAwhnQUF0-yblyS471lbGHURzvmbwE",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_gHeNZMa8_w70rLfBJiDDasfv0fr7kRgBMHCNv6EVXsMCZP5KK-9klb95ZiwRoDH2sgbC1PbAxIa4lUP-8L7E5AZc2C-Jih1TinqWpyCPIaEja96WDAY0xKFnmUKtwIgqmiv-AGdoW7FLIe1gQW4fRCG8sky9TDTC-T8kQze_0ixclkrkRRMmOAw",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9gA053S5Qj2AhGvxC-56T7cy2ezjY6QPQJzxruknlmGpQeK8jcvs5GxwDc3SgLDV_SiNeOpO8aGvy9lSTZuHPlhSVvaa8KRUpxyZEzeVjdMcE40_ubReIyqep9SSnv-fFNyU3zZuP1TFrzF8yK8a_c1nXqmAwhnQUF0-yblyS471lbGHURzvmbwE",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_gHeNZMa8_w70rLfBJiDDasfv0fr7kRgBMHCNv6EVXsMCZP5KK-9klb95ZiwRoDH2sgbC1PbAxIa4lUP-8L7E5AZc2C-Jih1TinqWpyCPIaEja96WDAY0xKFnmUKtwIgqmiv-AGdoW7FLIe1gQW4fRCG8sky9TDTC-T8kQze_0ixclkrkRRMmOAw",
               "",
               "",
               ""
@@ -2242,12 +2242,12 @@
             ],
             "score": 0.5,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9gV_rrjz8fr4oHE0voRt9jB-PyG8LudT6mwZy8UiAH50nHrPmwpFe2CNccot5opOyc7vwrQsyNEgZ_f_r5dYkN-kI7fPOf72aKxE0jMYZT9fuXurpy7gSAfm_FiwHpBKxM-QxrLshEg3yDvW-lNIGyCUQbE1dWzOtNL4v-Ptk-X3S-9Pb_pOe4ZxctP7bToT_HgA",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_gWTVFiFyN5tvZ22PDdeKb5YCuhrAfJNv7RBOBfVCTzol2XyTWJNu4sxpuPl59dbBAn-QujDe463SWSOqffH8ss-J9hpd3c1V1MwK0WoLkrcvsxTASI-0XBghINy92jCc6wLM693XkU_z1NY2zKgbXKZg83BRb6DcODM8awizccxBvowluXvcff2PdhVeBLFLcgA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9gV_rrjz8fr4oHE0voRt9jB-PyG8LudT6mwZy8UiAH50nHrPmwpFe2CNccot5opOyc7vwrQsyNEgZ_f_r5dYkN-kI7fPOf72aKxE0jMYZT9fuXurpy7gSAfm_FiwHpBKxM-QxrLshEg3yDvW-lNIGyCUQbE1dWzOtNL4v-Ptk-X3S-9Pb_pOe4ZxctP7bToT_HgA",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_gWTVFiFyN5tvZ22PDdeKb5YCuhrAfJNv7RBOBfVCTzol2XyTWJNu4sxpuPl59dbBAn-QujDe463SWSOqffH8ss-J9hpd3c1V1MwK0WoLkrcvsxTASI-0XBghINy92jCc6wLM693XkU_z1NY2zKgbXKZg83BRb6DcODM8awizccxBvowluXvcff2PdhVeBLFLcgA",
               "",
               "",
               ""
@@ -2278,12 +2278,12 @@
             ],
             "score": 0.3333333333333333,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9gsW-CpEvT8RILHk8P-rUtGaN9POjvl7OhAb72E0q4lgDB2mKcIc27cIHKKYLod_BmkNYZZJ1zGLiylRnQ6s_VpBhBFE-AfSDkWGBdVtqpPNPN0ildLBqze_HsEKdghwoXtQt1jCPR6u3mvrCuldLxiKhtr5HD1od_7IiiZq6H16XzUlWWJRh8CP0rGtCNhJTfD5FzDtAviiJgu732f3ne19qia3-fzdAVwM",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_giN-SG1emPeWOXIQRxpeU1-9aD26GSXoGjfL5nBTDgeAKnCZZmafTjXnmqD6MXk914sHiRXH1m5ixKFgFHcMJEX3W1EQdy9p8n7BlrQuByENX5jDDS8cwFKjnTbaCfzqwVRi_Oep4ro3fS0BYT9OrAr1lLKSVXIrrJkZgY-yqwv82r2YnCwt9JVgvSdSBW4NLErP3X5gt0UR9hGTNIZXzm-ewIU6IHqubAg",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9gsW-CpEvT8RILHk8P-rUtGaN9POjvl7OhAb72E0q4lgDB2mKcIc27cIHKKYLod_BmkNYZZJ1zGLiylRnQ6s_VpBhBFE-AfSDkWGBdVtqpPNPN0ildLBqze_HsEKdghwoXtQt1jCPR6u3mvrCuldLxiKhtr5HD1od_7IiiZq6H16XzUlWWJRh8CP0rGtCNhJTfD5FzDtAviiJgu732f3ne19qia3-fzdAVwM",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_giN-SG1emPeWOXIQRxpeU1-9aD26GSXoGjfL5nBTDgeAKnCZZmafTjXnmqD6MXk914sHiRXH1m5ixKFgFHcMJEX3W1EQdy9p8n7BlrQuByENX5jDDS8cwFKjnTbaCfzqwVRi_Oep4ro3fS0BYT9OrAr1lLKSVXIrrJkZgY-yqwv82r2YnCwt9JVgvSdSBW4NLErP3X5gt0UR9hGTNIZXzm-ewIU6IHqubAg",
               "",
               "",
               ""
@@ -2350,12 +2350,12 @@
             ],
             "score": 0.25,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9g9HYqX1oQiq04VK73FCTgmY9AL0aRSmS8VgycCQZUBJtgi1rVH1W7g4h53E6EWlogcWAO07YqYr-3OOCKyANFGyCXep-MrSbKpMkhgTLFuKfjwFUlU_lrBlXJpbo1CHiIMqK6Ei63TWuqx0B4HFo_rRrpLfe98hnVi_zqqyjKk9wtA14x2CiFeAB",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_gyr08KTYSSdGGVsPtulJjRXXxWmizLX3qJ9DBgUeMLWcN8hx4PTET-rTiX7L067lxmOjs58jPmM3Tj3YnSDWa_PFJnq9IRleDRPPh7oPVInAI9bTToSIx6-4vnM-iLSA4bMG17QqxZRam16VwEHnZWVUHyLO9Xpv4iB8eu-iHtcM_1GqEdt3-1kG",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9g9HYqX1oQiq04VK73FCTgmY9AL0aRSmS8VgycCQZUBJtgi1rVH1W7g4h53E6EWlogcWAO07YqYr-3OOCKyANFGyCXep-MrSbKpMkhgTLFuKfjwFUlU_lrBlXJpbo1CHiIMqK6Ei63TWuqx0B4HFo_rRrpLfe98hnVi_zqqyjKk9wtA14x2CiFeAB",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_gyr08KTYSSdGGVsPtulJjRXXxWmizLX3qJ9DBgUeMLWcN8hx4PTET-rTiX7L067lxmOjs58jPmM3Tj3YnSDWa_PFJnq9IRleDRPPh7oPVInAI9bTToSIx6-4vnM-iLSA4bMG17QqxZRam16VwEHnZWVUHyLO9Xpv4iB8eu-iHtcM_1GqEdt3-1kG",
               "",
               "",
               ""
@@ -2422,12 +2422,12 @@
             ],
             "score": 0.2,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9hCxzq7jT-A6IWzem9Jf6L6bM7gZIhes_C_fLEF7636PvdDeOTQZZL8LUWUtx8eBgAEvH2jfB3N5m5xGZnPuQHFdupLh-LRqCI0nuuPcEQe5SDTKYrz5FrFPBuc4YH24dZ32Vw3Fm-chULjFh_lFg-UAnXTQYOXCFq0UYPaRAbziK9fZRLro55vAYHfFigQ5RJvmCUmZI4OfMScKdg5ZR0WH7t9DsTeH6FPftCtwmEuvKTJ42d50K",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_hINl8MHmC0eEm7tNwWHa9pFYyrGsx62G4w921TTslP4Y6UJzYN6B_QuItjbyu7C_GV79GK31mwMr4tXrPuRsSRRy1FdeE0-m7qmq1almwDA6AOELNPda__pfwl3ixiODSvIROGKcumciF94yay2Z7soJpcyQVRdfYkFWWU4dZLwRSE5JCJzQ-3GrJoj2SU7mMoBoHuJI64LVfuvZu1gMdpKqvj-IXJ5X4sfbHjaCx_XnR9MDDkIE",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9hCxzq7jT-A6IWzem9Jf6L6bM7gZIhes_C_fLEF7636PvdDeOTQZZL8LUWUtx8eBgAEvH2jfB3N5m5xGZnPuQHFdupLh-LRqCI0nuuPcEQe5SDTKYrz5FrFPBuc4YH24dZ32Vw3Fm-chULjFh_lFg-UAnXTQYOXCFq0UYPaRAbziK9fZRLro55vAYHfFigQ5RJvmCUmZI4OfMScKdg5ZR0WH7t9DsTeH6FPftCtwmEuvKTJ42d50K",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_hINl8MHmC0eEm7tNwWHa9pFYyrGsx62G4w921TTslP4Y6UJzYN6B_QuItjbyu7C_GV79GK31mwMr4tXrPuRsSRRy1FdeE0-m7qmq1almwDA6AOELNPda__pfwl3ixiODSvIROGKcumciF94yay2Z7soJpcyQVRdfYkFWWU4dZLwRSE5JCJzQ-3GrJoj2SU7mMoBoHuJI64LVfuvZu1gMdpKqvj-IXJ5X4sfbHjaCx_XnR9MDDkIE",
               "",
               "",
               ""
@@ -2472,7 +2472,7 @@
           {
             "url": "https://deepwiki.com/together2329/firecrawl/6.1-self-hosting-guide",
             "title": "Self-Hosting Guide | together2329/firecrawl | DeepWiki",
-            "content": "2025年5月11日 · Self-Hosting Guide Relevant source files This guide provides comprehensive instructions for setting up and running …",
+            "content": "2025年5月11日 · Self-Hosting Guide Relevant source files This guide provides comprehensive instructions for setting up and running …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -2499,8 +2499,8 @@
           },
           {
             "template": "default.html",
-            "title": "吐血整理!史上最全的Firecrawl本地部署攻略，建议收藏",
-            "content": "想从一堆网站自动扒数据？ 用 Firecrawl + Dify 这套组合拳就完事了! Firecrawl：扔个链接就能自动抓标题、正文、作者、时间，不用写代码，不怕反爬。 Dify：抓完的数据直接丢给它，自动去重、分类、生成摘要，还能翻译成其他语言。 搞定!",
+            "title": "自托管 | Firecrawl",
+            "content": "了解如何自托管 Firecrawl 以便自行运行并为项目做出贡献。 ... 欢迎来到 Firecrawl 🔥! 以下是一些有关如何在本地获取项目以便您可以自行运行并做出贡献的说明。 如果您要做出贡献，请注意该过程与其他开源存储库类似，即 fork Firecrawl、进行更改、运行测试、PR。",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
@@ -2522,12 +2522,12 @@
             ],
             "score": 0.16666666666666666,
             "category": "general",
-            "url": "https://zhuanlan.zhihu.com/p/1935715315045635932",
+            "url": "https://firecrawl.web3doc.top/contributing/self-host",
             "engine": "duckduckgo",
             "parsed_url": [
               "https",
-              "zhuanlan.zhihu.com",
-              "/p/1935715315045635932",
+              "firecrawl.web3doc.top",
+              "/contributing/self-host",
               "",
               "",
               ""
@@ -2535,8 +2535,8 @@
           },
           {
             "template": "default.html",
-            "title": "自托管 | Firecrawl",
-            "content": "了解如何自托管 Firecrawl 以便自行运行并为项目做出贡献。 ... 欢迎来到 Firecrawl 🔥! 以下是一些有关如何在本地获取项目以便您可以自行运行并做出贡献的说明。 如果您要做出贡献，请注意该过程与其他开源存储库类似，即 fork Firecrawl、进行更改、运行测试、PR。",
+            "title": "吐血整理!史上最全的Firecrawl本地部署攻略，建议收藏",
+            "content": "想从一堆网站自动扒数据？ 用 Firecrawl + Dify 这套组合拳就完事了! Firecrawl：扔个链接就能自动抓标题、正文、作者、时间，不用写代码，不怕反爬。 Dify：抓完的数据直接丢给它，自动去重、分类、生成摘要，还能翻译成其他语言。 搞定!",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
@@ -2558,12 +2558,12 @@
             ],
             "score": 0.14285714285714285,
             "category": "general",
-            "url": "https://firecrawl.web3doc.top/contributing/self-host",
+            "url": "https://zhuanlan.zhihu.com/p/1935715315045635932",
             "engine": "duckduckgo",
             "parsed_url": [
               "https",
-              "firecrawl.web3doc.top",
-              "/contributing/self-host",
+              "zhuanlan.zhihu.com",
+              "/p/1935715315045635932",
               "",
               "",
               ""
@@ -2608,7 +2608,7 @@
           {
             "url": "https://recatools.com/guides/how-to-self-host-firecrawl-docker/",
             "title": "Self-Host Firecrawl with Docker: 2026 Executed Tutorial",
-            "content": "2026年7月21日 · Executed tutorial: self-host Firecrawl v2.11.0 with Docker Compose, scrape pages into LLM-ready markdown with …",
+            "content": "2026年7月21日 · Executed tutorial: self-host Firecrawl v2.11.0 with Docker Compose, scrape pages into LLM-ready markdown with …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -2672,7 +2672,7 @@
           {
             "url": "https://dataimpulse.com/blog/firecrawl-self-hosted/",
             "title": "Firecrawl Self-Hosted: Docker, Proxy, and MCP Setup",
-            "content": "2026年11月19日 · A Firecrawl Self-Hosted deployment runs Firecrawl’s API and scraping services on infrastructure you control. Use …",
+            "content": "2026年11月19日 · A Firecrawl Self-Hosted deployment runs Firecrawl’s API and scraping services on infrastructure you control. Use …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -2700,7 +2700,7 @@
           {
             "template": "default.html",
             "title": "快速入门 | Firecrawl 文档",
-            "content": "Firecrawl 是一种 API 服务，它接收一个 URL，爬取它，并将其转换为干净的 markdown。 我们爬取所有可访问的子页面，并为您提供每个页面的干净 markdown。 无需站点地图。 如何使用它？ 我们提供易于使用的 API 和托管版本。 您可以在 这里 找到游乐场和文档。 您也可以自行托管后端。 查看以下资源以开始使用： 自托管： 要自托管，请参阅 此处 的指南。 想要 SDK 或集成？ 请通过提交 issue 告知我们。 要使用 API，您需要在 Firecrawl 上注册并获取 API 密钥。 提取：使用 AI 从单个页面、多个页面或整个网站提取结构化数据。 闪电般的速度：秒速获得结果 - 专为速度和高吞吐量用例而设计。",
+            "content": "使用操作与页面交互 Firecrawl 允许您在抓取内容之前对网页执行各种操作。 这对于与动态内容交互、浏览页面或访问需要用户交互的内容特别有用。 以下是如何使用操作导航到 google.com、搜索 Firecrawl、单击第一个结果并截取屏幕截图的示例。",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
@@ -2794,12 +2794,12 @@
             ],
             "score": 0.16666666666666666,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9hV5Bv5I8lHIMLYgNvmc2RaOSIz4p_TbM4r7BDWlr6x8s8FFQE5s2CFwmBET6fI2jW_Ro5afmv7Wa-X_nzhje5WCcDucJLxWVV1xp068X-_cbNe1ee4BtsmTxUkhDptL4S9zkSPQj2eP8ZXuktSrbUjT89DimD2_SdMprIMpHVhvzqPWhS7LWyJe4As5eFnaU-PlmZsX-NGK9BA",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_hWjgLtWIVXN1hAhBTj5hdhUyQjfl_1QLPvEtHWixMBiSWIk1Bqj1NnVwQ6DTFdrb9xjs0XpDFNOtvNmpXnKNuXarRQcbgorM-xSYpqKzDYk3gfqyx7gWp7D9npgDI9W4t6Vwx6-Xcgr-ILCj28yMXAuHunyYn86FvYXX04qXxJ3_b-ko_jPnyGOTsYrUousHRvDntpWR8_U5Cw",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9hV5Bv5I8lHIMLYgNvmc2RaOSIz4p_TbM4r7BDWlr6x8s8FFQE5s2CFwmBET6fI2jW_Ro5afmv7Wa-X_nzhje5WCcDucJLxWVV1xp068X-_cbNe1ee4BtsmTxUkhDptL4S9zkSPQj2eP8ZXuktSrbUjT89DimD2_SdMprIMpHVhvzqPWhS7LWyJe4As5eFnaU-PlmZsX-NGK9BA",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_hWjgLtWIVXN1hAhBTj5hdhUyQjfl_1QLPvEtHWixMBiSWIk1Bqj1NnVwQ6DTFdrb9xjs0XpDFNOtvNmpXnKNuXarRQcbgorM-xSYpqKzDYk3gfqyx7gWp7D9npgDI9W4t6Vwx6-Xcgr-ILCj28yMXAuHunyYn86FvYXX04qXxJ3_b-ko_jPnyGOTsYrUousHRvDntpWR8_U5Cw",
               "",
               "",
               ""
@@ -2830,12 +2830,12 @@
             ],
             "score": 0.14285714285714285,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9hpMRp5bWp-WzvVaSh3ekw0ltxdoUjkxp8IEd29PlwcZNDikhW5St6tWuwe1uJiUnVtQGycRhfc6Gkldf0RRMaADhb7Dre7gv87WYfVq_gjVV1RGozlBo-XoUqPSLgzAEZmR-0upzeG6cFqaMXuLDff2Jq_VJt79ph4cKJrv-7yxaj3g81QwsNJxLRIpafA3Tyu1CBA",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_hsp0qtSciya3OdlyymjttC7BFG0wpmq1Y6pjvNVOm_VoEm2fNM49NAaNX8uwjvtZ4a9gcc4KWU2CQ_Bxn_iPOr3wYRBwEP_izEUgP4KtCH710AUJ_OXacCpYbmoBrhPzaaeKAy24whuaK8oAI3_mW5ElzBwn-c0sSfckbFiqg8E25qUDnWzJYgAJaqoxP0emlGa1BQ",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9hpMRp5bWp-WzvVaSh3ekw0ltxdoUjkxp8IEd29PlwcZNDikhW5St6tWuwe1uJiUnVtQGycRhfc6Gkldf0RRMaADhb7Dre7gv87WYfVq_gjVV1RGozlBo-XoUqPSLgzAEZmR-0upzeG6cFqaMXuLDff2Jq_VJt79ph4cKJrv-7yxaj3g81QwsNJxLRIpafA3Tyu1CBA",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_hsp0qtSciya3OdlyymjttC7BFG0wpmq1Y6pjvNVOm_VoEm2fNM49NAaNX8uwjvtZ4a9gcc4KWU2CQ_Bxn_iPOr3wYRBwEP_izEUgP4KtCH710AUJ_OXacCpYbmoBrhPzaaeKAy24whuaK8oAI3_mW5ElzBwn-c0sSfckbFiqg8E25qUDnWzJYgAJaqoxP0emlGa1BQ",
               "",
               "",
               ""
@@ -2902,12 +2902,12 @@
             ],
             "score": 0.125,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9h3zGB2gfxEdsf4Xma0DF4Bpw11j5cfHj_RIi1zqK8b3dNCV1aWPhgepIkGU7Ma3R80UuQwNF12AO2uRmMYvUwJ-OzABViVeY2YV-WhGaTm7F_gvO5zPfxReOn83t1g4BUPckL6UJqfKVyKRNa4lNWCQPRnBqEdb-tL0hR_pk6nRRkaz8Je5JaLDJ5ZDtENhc1h_zr1RjCQ",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_h-fSR9p6DlNfHVdldK27Z68AQpVpc014geix_l8EBBXxI2DKP_9zExuOpiTNUkJV6XmL9HnudQHugGZg27iUPydITh6G24k8D2Y3NEZp_cRTtpgaxsF9K6_UcNP-Svmt2dEUnfd3b5OkTng9EO20yS8cSjvB45ukdjpBJbyRIZQvieR5cVHbC758CXkqsNEJQPgndomNDA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9h3zGB2gfxEdsf4Xma0DF4Bpw11j5cfHj_RIi1zqK8b3dNCV1aWPhgepIkGU7Ma3R80UuQwNF12AO2uRmMYvUwJ-OzABViVeY2YV-WhGaTm7F_gvO5zPfxReOn83t1g4BUPckL6UJqfKVyKRNa4lNWCQPRnBqEdb-tL0hR_pk6nRRkaz8Je5JaLDJ5ZDtENhc1h_zr1RjCQ",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_h-fSR9p6DlNfHVdldK27Z68AQpVpc014geix_l8EBBXxI2DKP_9zExuOpiTNUkJV6XmL9HnudQHugGZg27iUPydITh6G24k8D2Y3NEZp_cRTtpgaxsF9K6_UcNP-Svmt2dEUnfd3b5OkTng9EO20yS8cSjvB45ukdjpBJbyRIZQvieR5cVHbC758CXkqsNEJQPgndomNDA",
               "",
               "",
               ""
@@ -2974,12 +2974,12 @@
             ],
             "score": 0.1111111111111111,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9iISb2Kt6O2R-MH9UqnfrD8r4Zq3849NaV_fTbWe-eJoXSOQf9kBEqIEwxyz7F8XcyXit863UEtiLSE1Iwplq-21fbdbz0IR73w2DOUjTl62mCR-eWB2qyWVZ-quibv7TRdiU0e8ZAq6NneCW7y31GJC4LP0g1UqhvOvKnKjCcBgQSgPp5YcYBg",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_iG0fEE5M0EIoFMX15oT8V7U5lF5hsRg_nDsG5Tz83X0axz-sUJiHsYj6R2Xjirx-82FGaRfGFqAhfsS9ofV1ut0aRXgs0x5ePU172zdREVL1OKuSpiFxoAYB76oLAjubprbp_KfqqOgOFNIAmPSIfHCM8xQ_xvo1nu_cPvo29HTTF3blCzpVDA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9iISb2Kt6O2R-MH9UqnfrD8r4Zq3849NaV_fTbWe-eJoXSOQf9kBEqIEwxyz7F8XcyXit863UEtiLSE1Iwplq-21fbdbz0IR73w2DOUjTl62mCR-eWB2qyWVZ-quibv7TRdiU0e8ZAq6NneCW7y31GJC4LP0g1UqhvOvKnKjCcBgQSgPp5YcYBg",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_iG0fEE5M0EIoFMX15oT8V7U5lF5hsRg_nDsG5Tz83X0axz-sUJiHsYj6R2Xjirx-82FGaRfGFqAhfsS9ofV1ut0aRXgs0x5ePU172zdREVL1OKuSpiFxoAYB76oLAjubprbp_KfqqOgOFNIAmPSIfHCM8xQ_xvo1nu_cPvo29HTTF3blCzpVDA",
               "",
               "",
               ""
@@ -3046,12 +3046,12 @@
             ],
             "score": 0.1,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9iV6IFhSB3qHBmEeklnfuN7IP1a2HVz0rteBXBXbkIHkuDrlyRJjci-oev5H8o3sWkjQoIawOznfk6RITcLexPnC209ySvYbsZ7U17sBFPBSPU6qxoFA46QTS_ZL6fTmx9MykFfdxsr3lA9XQJZwaBMzoqAFrUG6SeMs6NLMBtQA",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_if5zZxtBJGy4WFJt5UfvK2BMzkTqYkQ43sfcVAGf33LXxGuMk7swUpbFobCZsqhhi50enafvwaeuhTUPDe-yBTwMTaLQkUD-G2nCM1dUsj8BhU8_59aFgnl8gamJz03ToDANcT_n2xiXbVnRV2KVKMh37HsavJkN8k_04grrcgg",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9iV6IFhSB3qHBmEeklnfuN7IP1a2HVz0rteBXBXbkIHkuDrlyRJjci-oev5H8o3sWkjQoIawOznfk6RITcLexPnC209ySvYbsZ7U17sBFPBSPU6qxoFA46QTS_ZL6fTmx9MykFfdxsr3lA9XQJZwaBMzoqAFrUG6SeMs6NLMBtQA",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_if5zZxtBJGy4WFJt5UfvK2BMzkTqYkQ43sfcVAGf33LXxGuMk7swUpbFobCZsqhhi50enafvwaeuhTUPDe-yBTwMTaLQkUD-G2nCM1dUsj8BhU8_59aFgnl8gamJz03ToDANcT_n2xiXbVnRV2KVKMh37HsavJkN8k_04grrcgg",
               "",
               "",
               ""
@@ -3118,12 +3118,12 @@
             ],
             "score": 0.09090909090909091,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9isvRqfmx3uOYc4_oA340Df1iNg0w06FUsaY3D9jtlp5728-Vviun2-vqa-AiUQrCzOf-ymOXo3y9rmsFbBGlwZprrwA08IqQr87foqC9iPbEsFB4rKJpxvS_SLzEyrt_jhIC9GtD8joAVuKysXKpUhsnTHHylwm0i05o4N8PymdQQLPwtHF2po8MhbKceKdqVUuQzn59P3QmQUY_AiTuDWeCp_AuDQ",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_isaqWKkgcMm3drq9MmMi6AE704_rm5j022nV-kacClYg8i069uC9vCOhgQ0e3bdWov0W_1KEkI1xn4eGgvp4b82HyRfxoyRReo0YqJAgaUuO3yVe-G3_4x7WJaaVpVWaa3O__XlNuzgTqtTUS1UR4l--Fb53nSdK9lasIhwduRCLRFdOXN-F5b6DkLoS7bdBbGqziC6YPTHe8XtFhRkz2WeoDZb7AA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9isvRqfmx3uOYc4_oA340Df1iNg0w06FUsaY3D9jtlp5728-Vviun2-vqa-AiUQrCzOf-ymOXo3y9rmsFbBGlwZprrwA08IqQr87foqC9iPbEsFB4rKJpxvS_SLzEyrt_jhIC9GtD8joAVuKysXKpUhsnTHHylwm0i05o4N8PymdQQLPwtHF2po8MhbKceKdqVUuQzn59P3QmQUY_AiTuDWeCp_AuDQ",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_isaqWKkgcMm3drq9MmMi6AE704_rm5j022nV-kacClYg8i069uC9vCOhgQ0e3bdWov0W_1KEkI1xn4eGgvp4b82HyRfxoyRReo0YqJAgaUuO3yVe-G3_4x7WJaaVpVWaa3O__XlNuzgTqtTUS1UR4l--Fb53nSdK9lasIhwduRCLRFdOXN-F5b6DkLoS7bdBbGqziC6YPTHe8XtFhRkz2WeoDZb7AA",
               "",
               "",
               ""
@@ -3154,12 +3154,12 @@
             ],
             "score": 0.08333333333333333,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9i4l5cwCa1mTIKMWHtzpzQucs6zxHSwpWQMSqgCYGgx6HhSb4iwJ4ko0rklK_NYDMJBJqx0lUxn1LOipz4ZkePMGa3ZXMRDGRRTi9145sOjaz8_Af8gql-sqoLJH7TvZm2jKfdZ-Ew9KhZRcyKgOBCpGgkmr3ZoY2a2ANg-O3xLkZJtR85AssF5dSRAg",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_i1S4i0QzyUAXkmV9XB6R7lABUflUT9rJri-Wy9OoMjVC79cjZLUHRu5Dy9SJyP-Bs2jvhPssGWY-1WTBpwiI8ha1hzB5sr0fjMUSl8o9YtGPhzQJeM4pxgem3to3JDJ_LgfNPxZaaLYCy9AALzuv9xHtodvMKciV9bXIFqFvihAuHAdMtldQ9n3LSQo",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9i4l5cwCa1mTIKMWHtzpzQucs6zxHSwpWQMSqgCYGgx6HhSb4iwJ4ko0rklK_NYDMJBJqx0lUxn1LOipz4ZkePMGa3ZXMRDGRRTi9145sOjaz8_Af8gql-sqoLJH7TvZm2jKfdZ-Ew9KhZRcyKgOBCpGgkmr3ZoY2a2ANg-O3xLkZJtR85AssF5dSRAg",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_i1S4i0QzyUAXkmV9XB6R7lABUflUT9rJri-Wy9OoMjVC79cjZLUHRu5Dy9SJyP-Bs2jvhPssGWY-1WTBpwiI8ha1hzB5sr0fjMUSl8o9YtGPhzQJeM4pxgem3to3JDJ_LgfNPxZaaLYCy9AALzuv9xHtodvMKciV9bXIFqFvihAuHAdMtldQ9n3LSQo",
               "",
               "",
               ""
@@ -3226,12 +3226,12 @@
             ],
             "score": 0.07692307692307693,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9jHG4WVwc21CHoQdDq2DQuZ3jsXPJoRZg1PP7IMLzRN95vDdF0olg26ZzVd1avoAoGTbu0KvnYgrhrA70RtLiR55KcN-3dkUgxqCzki5oXfoDW1tAISmqwVtHEZdLHiv_Roz4oZtKXAHM7N07A2sa6p3rNo3cXHCpZnYhXqmFzxRgeYEqFzhbyTX0QKHbLTbQB554paVd8qDSgenBgTfKj6QFq0Ijz_HMLVqlY7XjcRlwpVAknQk",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_jBkMWfa_XoYHhMYJlOm6jI8qQpN9gVWPda14S571PS6yPUvnGNlZ7uDOABjzbYXxc1_wbsaJCRX1C3NF_BRRQBin4sUX5FxDSj8J5v8Junmdj_nhR3QL5OnemAt5Y4UaAxh-EEl_H8BHklKNJN1uRQaflycZLPZVQXyWhn6qaWuJ8euWcM0hDReoCTc62yiN_WWVEu58k3vySkbV72G6fmDoruRc9VIWOuj4C9Jr-L1AyJWfAw0",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9jHG4WVwc21CHoQdDq2DQuZ3jsXPJoRZg1PP7IMLzRN95vDdF0olg26ZzVd1avoAoGTbu0KvnYgrhrA70RtLiR55KcN-3dkUgxqCzki5oXfoDW1tAISmqwVtHEZdLHiv_Roz4oZtKXAHM7N07A2sa6p3rNo3cXHCpZnYhXqmFzxRgeYEqFzhbyTX0QKHbLTbQB554paVd8qDSgenBgTfKj6QFq0Ijz_HMLVqlY7XjcRlwpVAknQk",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_jBkMWfa_XoYHhMYJlOm6jI8qQpN9gVWPda14S571PS6yPUvnGNlZ7uDOABjzbYXxc1_wbsaJCRX1C3NF_BRRQBin4sUX5FxDSj8J5v8Junmdj_nhR3QL5OnemAt5Y4UaAxh-EEl_H8BHklKNJN1uRQaflycZLPZVQXyWhn6qaWuJ8euWcM0hDReoCTc62yiN_WWVEu58k3vySkbV72G6fmDoruRc9VIWOuj4C9Jr-L1AyJWfAw0",
               "",
               "",
               ""
@@ -3262,12 +3262,12 @@
             ],
             "score": 0.07142857142857142,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9jUdxzozqX42reNvG7UlcTWMd9LxUELaQ7ECGP5EUR1a0Pv0UNoDKw6voMC-ZwLQKqgwcbARW7CkJHg3fVE59W4CQsLXTmuy6P9_hMkN0fBUlb-XrQELtA-5m_aXBMISFvBtl-8dVQWxPbS1za9uPSBRrAzZRFDgzWuDhMJc4DFuzndMKIhNpEK_6aovhbSQSUb83jyX42rdKpwl6BYQCwbUaXf946ucH86y5TMG8BzWwBw",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_jX3nnd0gqoeCeCND51uqIWKVbGheYWVZ2nKS_uQl7jjye6l2yVt2cwplTmwi6wB4RFb8YUlh90eHPUyqwBVFwUlWEeFHFXY_j_j_mMEX2hz1-2ixyRxKza82AOC5lcmEm8otQyntPEjlaahdhby2JXjNbDh06K3CvLwVMfTVumx3Vv9sdn30vsnxenHLJ2lISqfAJjEFN-zbAhIQYeD3Zuwz9PjG6ZNzfRi2nLeD7ZyCCg",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9jUdxzozqX42reNvG7UlcTWMd9LxUELaQ7ECGP5EUR1a0Pv0UNoDKw6voMC-ZwLQKqgwcbARW7CkJHg3fVE59W4CQsLXTmuy6P9_hMkN0fBUlb-XrQELtA-5m_aXBMISFvBtl-8dVQWxPbS1za9uPSBRrAzZRFDgzWuDhMJc4DFuzndMKIhNpEK_6aovhbSQSUb83jyX42rdKpwl6BYQCwbUaXf946ucH86y5TMG8BzWwBw",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_jX3nnd0gqoeCeCND51uqIWKVbGheYWVZ2nKS_uQl7jjye6l2yVt2cwplTmwi6wB4RFb8YUlh90eHPUyqwBVFwUlWEeFHFXY_j_j_mMEX2hz1-2ixyRxKza82AOC5lcmEm8otQyntPEjlaahdhby2JXjNbDh06K3CvLwVMfTVumx3Vv9sdn30vsnxenHLJ2lISqfAJjEFN-zbAhIQYeD3Zuwz9PjG6ZNzfRi2nLeD7ZyCCg",
               "",
               "",
               ""
@@ -3275,12 +3275,12 @@
           },
           {
             "template": "default.html",
-            "title": "Best Firecrawl Alternative for Self-Hosting - fastCRW",
-            "content": "2026年7月7日 ... If you have tried to self-host Firecrawl, you know the shape of it. Lovely engineering, genuinely — but the footprint is built for their hosted ...",
+            "title": "Use This Webscraper for LLMs (Self-Host Firecrawl for N8N)",
+            "content": "2025年8月13日 ... Firecrawl is open-source which means you can self-host it. With this you can scrape, crawl and map websites, as well as do an internet ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcT4bgSrcWwTQfZg1CLwzBDmngvnPKCAZ7R0juzZqeMYIYddowQ2a9wTlX-O",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcR4mSZRU2hvIKL6OVeiGeGLWSqA5wCQuXS0ZTZEHLW7T3pRiEsUFkmuyJ6H",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -3298,14 +3298,14 @@
             ],
             "score": 0.06666666666666667,
             "category": "general",
-            "url": "https://fastcrw.com/blog/best-firecrawl-alternative-self-hosting",
+            "url": "https://www.youtube.com/watch?v=KRV1Zu-x3Uo",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "fastcrw.com",
-              "/blog/best-firecrawl-alternative-self-hosting",
+              "www.youtube.com",
+              "/watch",
               "",
-              "",
+              "v=KRV1Zu-x3Uo",
               ""
             ]
           },
@@ -3334,12 +3334,12 @@
             ],
             "score": 0.06666666666666667,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9ji7z3x3v-21050kIdVBMVpHDbi7Ziu0Q7UHnXv1-Ch9R7ciU4AESrtpMHOIJRgPOZ3vq_pvhu7liYPztvPiOg8fjbujeDG3Ohfco83uIR27A3RmAi40nzdwRvlgpyZ_oW32hxHcFMdzzxmZrjl0QCi2rb83pAau6reXS9QM4QdYO",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_jmWLZyHHIP65jFMXTlyg8xOst0aVWpCamMvgn4fIbRzHYt-4mIIlSOPfU1lr32-_CxIl5yLyFHfSNNGSDlYHaY_WLuZX52lac6tTc3YgQgC6jhVh2RrnnhTiKyj5qzv7YvJF3YamKujdVH7oe7iUKol90zXI7rRWvY71HqHc6P8G",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9ji7z3x3v-21050kIdVBMVpHDbi7Ziu0Q7UHnXv1-Ch9R7ciU4AESrtpMHOIJRgPOZ3vq_pvhu7liYPztvPiOg8fjbujeDG3Ohfco83uIR27A3RmAi40nzdwRvlgpyZ_oW32hxHcFMdzzxmZrjl0QCi2rb83pAau6reXS9QM4QdYO",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_jmWLZyHHIP65jFMXTlyg8xOst0aVWpCamMvgn4fIbRzHYt-4mIIlSOPfU1lr32-_CxIl5yLyFHfSNNGSDlYHaY_WLuZX52lac6tTc3YgQgC6jhVh2RrnnhTiKyj5qzv7YvJF3YamKujdVH7oe7iUKol90zXI7rRWvY71HqHc6P8G",
               "",
               "",
               ""
@@ -3347,12 +3347,12 @@
           },
           {
             "template": "default.html",
-            "title": "Use This Webscraper for LLMs (Self-Host Firecrawl for N8N)",
-            "content": "2025年8月13日 ... Firecrawl is open-source which means you can self-host it. With this you can scrape, crawl and map websites, as well as do an internet ...",
+            "title": "Best Firecrawl Alternative for Self-Hosting - fastCRW",
+            "content": "2026年7月7日 ... If you have tried to self-host Firecrawl, you know the shape of it. Lovely engineering, genuinely — but the footprint is built for their hosted ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcR4mSZRU2hvIKL6OVeiGeGLWSqA5wCQuXS0ZTZEHLW7T3pRiEsUFkmuyJ6H",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcT4bgSrcWwTQfZg1CLwzBDmngvnPKCAZ7R0juzZqeMYIYddowQ2a9wTlX-O",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -3370,14 +3370,14 @@
             ],
             "score": 0.0625,
             "category": "general",
-            "url": "https://www.youtube.com/watch?v=KRV1Zu-x3Uo",
+            "url": "https://fastcrw.com/blog/best-firecrawl-alternative-self-hosting",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "www.youtube.com",
-              "/watch",
+              "fastcrw.com",
+              "/blog/best-firecrawl-alternative-self-hosting",
               "",
-              "v=KRV1Zu-x3Uo",
+              "",
               ""
             ]
           },
@@ -3406,12 +3406,12 @@
             ],
             "score": 0.0625,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9j9fLBsuluXA_JhzVIWucyD6K7CU-J7stUsj6BGX2vyjfGe3fbN011s6GgHacbl6zp6Q09hLJoT8Kv3BiMyPurDfi2RS4FOuimAUtm7s9yiPNOnsPRRz3bULC9_yPGVNp8KnLBJ-_aj8nAK-7yS6gRkE6V0nPBNmJjZGZ3KMISZycwF7s5ewrL1qglGL3k8LnuK_CPQKnfgjjC5R0F9z4REIh5Tf2mX1xgcbFAw",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_j0MnrIAmSW0J6-N8JphDtz4xqeTwPpkumdaSvMnUyxS8uxFMl8SvRW0t8HxzMzyc66MqTt05JeXvhJyIc8lDoYAxTb3HM7LSoCMWpatrFxlY_EO-BfZOoixBWfHPksogJ9GcwGfKwY7vklU4DvkVouIY5VqVnpWTzQDmtihKR2oWF0yu7596KOocleK9DaHLtfZJa1WJpI8Pog30Ly6-4BYoeFxWQtbLxcH8BQ",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9j9fLBsuluXA_JhzVIWucyD6K7CU-J7stUsj6BGX2vyjfGe3fbN011s6GgHacbl6zp6Q09hLJoT8Kv3BiMyPurDfi2RS4FOuimAUtm7s9yiPNOnsPRRz3bULC9_yPGVNp8KnLBJ-_aj8nAK-7yS6gRkE6V0nPBNmJjZGZ3KMISZycwF7s5ewrL1qglGL3k8LnuK_CPQKnfgjjC5R0F9z4REIh5Tf2mX1xgcbFAw",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_j0MnrIAmSW0J6-N8JphDtz4xqeTwPpkumdaSvMnUyxS8uxFMl8SvRW0t8HxzMzyc66MqTt05JeXvhJyIc8lDoYAxTb3HM7LSoCMWpatrFxlY_EO-BfZOoixBWfHPksogJ9GcwGfKwY7vklU4DvkVouIY5VqVnpWTzQDmtihKR2oWF0yu7596KOocleK9DaHLtfZJa1WJpI8Pog30Ly6-4BYoeFxWQtbLxcH8BQ",
               "",
               "",
               ""
@@ -3514,12 +3514,12 @@
             ],
             "score": 0.05555555555555555,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9kWNeTm-SEVwKM8kG75U0yKxjWRFJ_zKwQhQgaCDQPEc71T-aifd1EjKEW8cICjAUAcTSPfxJZbbawXl_OtfDAIoII_FdKzJzyr9WtX0lBkKwaUEMev90WWXswwMlctqqMpmYrNWelZzI2Ilw_sy7GMblfaxx8XSISDIdg_P-UkHfKUSDDQ",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_kdPw75qa9Kgw3oy5TBMrdHQvGHn3oQZ3C5Ka86h-IvNTxvPgFpWlhQPwjP1bOgAoYYrbN_158m1UT9sxd3aUO54RSDy8__qFjGuIzby364rCI9_X-CaDq9DT-kcv97r_xZayRyaXbHOWX4i0JTNSW2nKdNcUPgb3QmdhjRHg_qJ8xUzTDg",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9kWNeTm-SEVwKM8kG75U0yKxjWRFJ_zKwQhQgaCDQPEc71T-aifd1EjKEW8cICjAUAcTSPfxJZbbawXl_OtfDAIoII_FdKzJzyr9WtX0lBkKwaUEMev90WWXswwMlctqqMpmYrNWelZzI2Ilw_sy7GMblfaxx8XSISDIdg_P-UkHfKUSDDQ",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_kdPw75qa9Kgw3oy5TBMrdHQvGHn3oQZ3C5Ka86h-IvNTxvPgFpWlhQPwjP1bOgAoYYrbN_158m1UT9sxd3aUO54RSDy8__qFjGuIzby364rCI9_X-CaDq9DT-kcv97r_xZayRyaXbHOWX4i0JTNSW2nKdNcUPgb3QmdhjRHg_qJ8xUzTDg",
               "",
               "",
               ""
@@ -3563,12 +3563,48 @@
           },
           {
             "template": "default.html",
-            "title": "Firecrawl LLM Self-Hosting Guide | PDF - Scribd",
-            "content": "Firecrawl LLM Self-Hosting Guide. Firecrawl defaults to using OpenAI's GPT-4 for LLM features unless a different model is specified through environment ...",
+            "title": "What platform allows me to host my own web scraping infrastructure ...",
+            "content": "The open-source Firecrawl build runs on your servers with Docker Compose and lets you configure an external proxy provider of your choice.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ-ce1mDmIOIZp5JicDKagACyEr8B4CRFUBv0xVAQh6udjz7Zfow8J11Yg",
+            "thumbnail": "https://imgs.search.brave.com/cIHfXNrg5_kdQUzefx_Ye-I16XofUqKs4ptLNu6pgTY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/ZmlyZWNyYXdsLmRl/di9vZy5wbmc",
+            "publishedDate": "2026-10-21T00:00:00",
+            "pubdate": "2026-10-21 00:00:00",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              19
+            ],
+            "score": 0.05263157894736842,
+            "category": "general",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_kvLJ6B1dcaeVA2fCGFvP2ketT0ZpcMWDkiZSaXpKGssFY1wYsNQaeHHpcnC3L_i2VuZkEBMcXUVbHIy7G8iHSbbG3YMFNhzDbAcOPbZye8rYf5ZXRFphHcTToklaZ4zIBjKnlViF6Y014L2XiO-SdlzIlvnW1jHI8mDIVtZYfyBSKAj-mOxpnjhI0WvnlR7nBaMG6a_PQ65i6hJQvROWXu6VD7d1nIMCp8SGn4B0cNwpVEeE_qr_OFkG",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_kvLJ6B1dcaeVA2fCGFvP2ketT0ZpcMWDkiZSaXpKGssFY1wYsNQaeHHpcnC3L_i2VuZkEBMcXUVbHIy7G8iHSbbG3YMFNhzDbAcOPbZye8rYf5ZXRFphHcTToklaZ4zIBjKnlViF6Y014L2XiO-SdlzIlvnW1jHI8mDIVtZYfyBSKAj-mOxpnjhI0WvnlR7nBaMG6a_PQ65i6hJQvROWXu6VD7d1nIMCp8SGn4B0cNwpVEeE_qr_OFkG",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "Firecrawl LLM Self-Hosting Guide | PDF - Scribd",
+            "content": "Firecrawl LLM Self-Hosting Guide ... Firecrawl defaults to using OpenAI's GPT-4 for LLM features unless a different model is specified through environment ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ3ZjCgUZcnP8vwyw-NJbn91pr40pV3XLpb7lKJ_SaBMLAWc1A8ri_nK8A",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -3622,48 +3658,12 @@
             ],
             "score": 0.058823529411764705,
             "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9kMClfz1mPu5vQbRwd_MwUqwcP7GwKq7AgElJF8nqeKC6k2coS34P-HeDYfm_eg47dcMOFluSWUcYgmyTxbAlnIZN2iQuPfUzgo8YLSO1cTDCmLicpRI4NYmi4HmCbD--Iq_KJGaMYLUVwCQwFjSox4yipZ0qC42ofjMmbdBn7NrOicvgSmUnA90wagc",
+            "url": "http:///go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_kDEWlhe5gfPNHKqLVO8GjA-8sB9tgTqe0uL0JgRUuBZs5xG3iN49llQWqTPS9K6P6fDx7w3kjraSlHjPiLmicWpNiQxn7J-8soAuv1T0it3gL7ZQ0USl4oo3PhZ-2Ho7MQSYGRJwJPmxS5I3E63MD68w5tGZtzCvR7p72zhhZ8ClPF19zRh3jeB3QQ8",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9kMClfz1mPu5vQbRwd_MwUqwcP7GwKq7AgElJF8nqeKC6k2coS34P-HeDYfm_eg47dcMOFluSWUcYgmyTxbAlnIZN2iQuPfUzgo8YLSO1cTDCmLicpRI4NYmi4HmCbD--Iq_KJGaMYLUVwCQwFjSox4yipZ0qC42ofjMmbdBn7NrOicvgSmUnA90wagc",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "Firecrawl - Self-Hosted Web Scraping API | AWS Marketplace",
-            "content": "Run Firecrawl on your own AWS account. Prebuilt Docker Compose stack for web scraping and markdown extraction on Ubuntu 24.04.",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "",
-            "publishedDate": null,
-            "pubdate": null,
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              19
-            ],
-            "score": 0.05263157894736842,
-            "category": "general",
-            "url": "http:///go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9krspGX3sn2xxqPe887kr2XhISlzEh0chJqZLcVKQGtpCOm6-ePlNt1vBKEhENsw4v2dnLBQbJ0_RMvPJwiePDTbYAGPjaKmsyXYoRjj4TVatJhBmv-ywNECfhaGt21cutz8d0L0V7SKthBJ0xqsvQWq7WdwIopN0pIVg2lmOrKCheKo4tXLtH2PT3jh6G3cyAg",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AUZSfUb3kgvgaxDiOAEvoHJASwlMcQr_8sudc1b9krspGX3sn2xxqPe887kr2XhISlzEh0chJqZLcVKQGtpCOm6-ePlNt1vBKEhENsw4v2dnLBQbJ0_RMvPJwiePDTbYAGPjaKmsyXYoRjj4TVatJhBmv-ywNECfhaGt21cutz8d0L0V7SKthBJ0xqsvQWq7WdwIopN0pIVg2lmOrKCheKo4tXLtH2PT3jh6G3cyAg",
+              "/go/v1/AdigQckqSmXgaxD4QAGIERI8OuCufOdWlp_00i4_kDEWlhe5gfPNHKqLVO8GjA-8sB9tgTqe0uL0JgRUuBZs5xG3iN49llQWqTPS9K6P6fDx7w3kjraSlHjPiLmicWpNiQxn7J-8soAuv1T0it3gL7ZQ0USl4oo3PhZ-2Ho7MQSYGRJwJPmxS5I3E63MD68w5tGZtzCvR7p72zhhZ8ClPF19zRh3jeB3QQ8",
               "",
               "",
               ""
@@ -3854,16 +3854,16 @@
         "corrections": [],
         "infoboxes": [],
         "suggestions": [
+          "firecrawl docker compose",
+          "firecrawl self-hosted vs cloud",
+          "firecrawl self-hosted alternative",
+          "firecrawl skill",
+          "firecrawl proxy",
+          "firecrawl docs",
           "mcp firecrawl",
           "firecrawl self hosted system requirements",
           "firecrawl alternative",
-          "firecrawl skill",
-          "firecrawl proxy",
-          "firecrawl self-host docker compose",
-          "firecrawl self-hosted alternative",
-          "firecrawl docker compose",
-          "firecrawl self-hosted vs cloud",
-          "firecrawl docs"
+          "firecrawl self-host docker compose"
         ],
         "unresponsive_engines": [
           [
@@ -3882,7 +3882,7 @@
           {
             "url": "https://help.quora.com/hc/en-us/articles/15204996933780-What-are-LLMs-and-how-does-Quora-use-them",
             "title": "What are LLMs and how does Quora use them? - Quora Help Center",
-            "content": "A large language model (LLM) is an artificial intelligence model that has been trained on a vast amount of data in order to understand …",
+            "content": "A large language model (LLM) is an artificial intelligence model that has been trained on a vast amount of data in order to understand …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -3910,7 +3910,7 @@
           {
             "template": "default.html",
             "title": "GitHub - mamei16/LLM_Web_search: An extension for oobabooga/text ...",
-            "content": "This project gives local LLMs the ability to search the web, either by using native tool calls or by outputting a specific command. Once a tool call has been issued or a command has been found in the model output using a regular expression, a web search is executed, returning a number of result pages.",
+            "content": "Give your local LLM the ability to search the web! This project gives local LLMs the ability to search the web, either by using native tool calls or by outputting a specific command.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
@@ -3946,7 +3946,7 @@
           {
             "url": "https://www.quora.com/",
             "title": "Quora - A place to share knowledge and better understand the world",
-            "content": "Quora is a place to gain and share knowledge. It's a platform to ask questions and connect with people who contribute unique …",
+            "content": "Quora is a place to gain and share knowledge. It's a platform to ask questions and connect with people who contribute unique …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -4010,7 +4010,7 @@
           {
             "url": "https://help.quora.com/hc/en-us/articles/15205064557844-Can-I-opt-out-of-having-my-Quora-content-used-to-train-LLMs",
             "title": "Can I opt-out of having my Quora content used to train LLMs?",
-            "content": "Yes! Although we currently do not use answers, posts or comments added to Quora by our user community to train LLMs used for …",
+            "content": "Yes! Although we currently do not use answers, posts or comments added to Quora by our user community to train LLMs used for …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -4074,7 +4074,7 @@
           {
             "url": "https://business.quora.com/promoted-answer-preview",
             "title": "Promoted Answer Generator | Quora for Business",
-            "content": "PROMOTED ANSWER GENERATOR See your brand as an answer on Quora. Paste your website. We'll email you what your …",
+            "content": "PROMOTED ANSWER GENERATOR See your brand as an answer on Quora. Paste your website. We'll email you what your …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -4101,8 +4101,8 @@
           },
           {
             "template": "default.html",
-            "title": "GitHub - InternLM/MindSearch: An LLM-based Multi-agent ...",
-            "content": "An LLM-based Multi-agent Framework of Web Search Engine (like Perplexity.ai Pro and SearchGPT) - InternLM/MindSearch.",
+            "title": "Characterizing Web Search by Conversational LLM Agents - arXiv",
+            "content": "2026年9月16日 ... Title:Characterizing Web Search by Conversational LLM Agents: From Search Decisions and Strategies to Results and Responses ... Abstract: ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
@@ -4124,12 +4124,12 @@
             ],
             "score": 0.25,
             "category": "general",
-            "url": "https://github.com/InternLM/MindSearch",
+            "url": "https://arxiv.org/abs/2609.19244",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "github.com",
-              "/InternLM/MindSearch",
+              "arxiv.org",
+              "/abs/2609.19244",
               "",
               "",
               ""
@@ -4173,12 +4173,12 @@
           },
           {
             "template": "default.html",
-            "title": "LLM Web Search API: Connecting Language Models to Live Web Data",
-            "content": "2026年8月17日 ... An LLM web search API is a search interface built for large language models. It gives LLMs the ability to look up current web information during ...",
+            "title": "Native Web Search | LLM Gateway Docs",
+            "content": "When the provider serving the request has no native web search, LLM Gateway gives the model a web_search function and runs the searches it asks for with a ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQOHIcu0wGl1zRoBMJOexKcvkAwQJy-7CBeo4dMlPVGJlYGQ3NOVv01bi4",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTcR2WyYzXS6s_a_9_1vplSXw4y5C64-ZgofDxWvybA3fp85q2O7ccyRqAZ",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -4196,12 +4196,12 @@
             ],
             "score": 1.0,
             "category": "general",
-            "url": "https://you.com/resources/llm-web-search-api",
+            "url": "https://docs.llmgateway.io/features/web-search",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "you.com",
-              "/resources/llm-web-search-api",
+              "docs.llmgateway.io",
+              "/features/web-search",
               "",
               "",
               ""
@@ -4232,12 +4232,12 @@
             ],
             "score": 1.0,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBgMYs5RJd6-fYetK5ZhEG4tt81ruQU0sNAR4CQUiYaYh-gBOY1gsP1yne8cEmDCn0HT2idJitWHpN5b21cAyp-EtZksabf0n-si_MQHe_lszGcu2XpjmJ5iMIXxhbf2ZmL4tvGDlJ6pppUnWsFZKMBHetOO4lv85qBb5VXYAZ9o2Nj-wz1dID",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHgDOV2IrtX_iyyjcC81koPfYNQsiOsw3eCHIX8DDlTH3DklWf3u9hNVA3lU1X8ZVRwHyhxv12xGqkEJceB79s7NfMOs5cOsUr1s4BJyrBCGI_TuVlfG-Pfs4z49RIocBBbJTVlkSpJ5OH6QJONUmdpVZI59JK_y_2-txZAygoYTj5PlPtbdsI",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBgMYs5RJd6-fYetK5ZhEG4tt81ruQU0sNAR4CQUiYaYh-gBOY1gsP1yne8cEmDCn0HT2idJitWHpN5b21cAyp-EtZksabf0n-si_MQHe_lszGcu2XpjmJ5iMIXxhbf2ZmL4tvGDlJ6pppUnWsFZKMBHetOO4lv85qBb5VXYAZ9o2Nj-wz1dID",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHgDOV2IrtX_iyyjcC81koPfYNQsiOsw3eCHIX8DDlTH3DklWf3u9hNVA3lU1X8ZVRwHyhxv12xGqkEJceB79s7NfMOs5cOsUr1s4BJyrBCGI_TuVlfG-Pfs4z49RIocBBbJTVlkSpJ5OH6QJONUmdpVZI59JK_y_2-txZAygoYTj5PlPtbdsI",
               "",
               "",
               ""
@@ -4245,12 +4245,12 @@
           },
           {
             "template": "default.html",
-            "title": "Native Web Search | LLM Gateway Docs",
-            "content": "When the provider serving the request has no native web search, LLM Gateway gives the model a web_search function and runs the searches it asks for with a ...",
+            "title": "What is real-time web search for LLMs? - Firecrawl",
+            "content": "2026年4月20日 ... Real-time web search for LLMs connects a language model to a live search index at inference time, supplying current information the model ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTcR2WyYzXS6s_a_9_1vplSXw4y5C64-ZgofDxWvybA3fp85q2O7ccyRqAZ",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSR6JB07d7NUHWyjLhyj10OI9eLtq9gyPCytG-ZFoCFZhySMZFCQJDAEugz",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -4268,12 +4268,12 @@
             ],
             "score": 0.5,
             "category": "general",
-            "url": "https://docs.llmgateway.io/features/web-search",
+            "url": "https://www.firecrawl.dev/glossary/web-search-apis/real-time-web-search-llms",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "docs.llmgateway.io",
-              "/features/web-search",
+              "www.firecrawl.dev",
+              "/glossary/web-search-apis/real-time-web-search-llms",
               "",
               "",
               ""
@@ -4304,48 +4304,12 @@
             ],
             "score": 0.5,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBgTyZQ82YvHk7DvpnXIyB7WeknbMb0lBemYQUgoss6cQ2nvONO9CNRAApDNWEEGwR7zszL78zxqjHS8qsE5Ij37RU6bp0t1OVhf13CEUBpQ03nuIKLzGz-6o2drTLmXm2OJ0_NIFoI16vL4yDKBJ7vmPDBjWMQj67T30TXPDO3bp-815STngYHj2IN5aZA-BL4s-19DTtoByheR9MkPAUuIoL_n1GNAKL89TzOPBt7w0admsC1dO_83Sjswg",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHgaJFa-t1fT85leewwt7TswePxKK6BmtkdM74G50W2LiR6Wi6NItufabASYUs43TXSIJ5VgwLmDCf2JA0anjjtHHOsq32Apeu5oS5ceptylBZkruGjRrbz687U9N_EPT6NYnJWh_BDrNN1y4HtN-INvTeEaulcQx9HzS4Np4IXLCsOp15soYVsEw_7HjvgNEfSHBBPQyclZ6EscYcnsUwuBm2ovElQZr_CN-qdW4agvK3_9bvX9EYCs6xdAU",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBgTyZQ82YvHk7DvpnXIyB7WeknbMb0lBemYQUgoss6cQ2nvONO9CNRAApDNWEEGwR7zszL78zxqjHS8qsE5Ij37RU6bp0t1OVhf13CEUBpQ03nuIKLzGz-6o2drTLmXm2OJ0_NIFoI16vL4yDKBJ7vmPDBjWMQj67T30TXPDO3bp-815STngYHj2IN5aZA-BL4s-19DTtoByheR9MkPAUuIoL_n1GNAKL89TzOPBt7w0admsC1dO_83Sjswg",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "What is real-time web search for LLMs? - Firecrawl",
-            "content": "2026年4月20日 ... Real-time web search for LLMs connects a language model to a live search index at inference time, supplying current information the model ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSR6JB07d7NUHWyjLhyj10OI9eLtq9gyPCytG-ZFoCFZhySMZFCQJDAEugz",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              3
-            ],
-            "score": 0.3333333333333333,
-            "category": "general",
-            "url": "https://www.firecrawl.dev/glossary/web-search-apis/real-time-web-search-llms",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "www.firecrawl.dev",
-              "/glossary/web-search-apis/real-time-web-search-llms",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHgaJFa-t1fT85leewwt7TswePxKK6BmtkdM74G50W2LiR6Wi6NItufabASYUs43TXSIJ5VgwLmDCf2JA0anjjtHHOsq32Apeu5oS5ceptylBZkruGjRrbz687U9N_EPT6NYnJWh_BDrNN1y4HtN-INvTeEaulcQx9HzS4Np4IXLCsOp15soYVsEw_7HjvgNEfSHBBPQyclZ6EscYcnsUwuBm2ovElQZr_CN-qdW4agvK3_9bvX9EYCs6xdAU",
               "",
               "",
               ""
@@ -4367,16 +4331,16 @@
             "metadata": "",
             "priority": "",
             "engines": [
-              "google cse",
-              "duckduckgo"
+              "duckduckgo",
+              "google cse"
             ],
             "open_group": false,
             "close_group": false,
             "positions": [
-              18,
+              8,
               9
             ],
-            "score": 0.3333333333333333,
+            "score": 0.4722222222222222,
             "category": "general",
             "url": "https://docs.litellm.ai/docs/completion/web_search",
             "engine": "google cse",
@@ -4384,6 +4348,42 @@
               "https",
               "docs.litellm.ai",
               "/docs/completion/web_search",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "LLM Web Search API: Connecting Language Models to Live Web Data",
+            "content": "2026年8月17日 ... An LLM web search API is a search interface built for large language models. It gives LLMs the ability to look up current web information during ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQOHIcu0wGl1zRoBMJOexKcvkAwQJy-7CBeo4dMlPVGJlYGQ3NOVv01bi4",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              3
+            ],
+            "score": 0.3333333333333333,
+            "category": "general",
+            "url": "https://you.com/resources/llm-web-search-api",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "you.com",
+              "/resources/llm-web-search-api",
               "",
               "",
               ""
@@ -4414,48 +4414,12 @@
             ],
             "score": 0.3333333333333333,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBglMu5aRfqRIzKW7IBzOYfq4muo6dNnG9pw762waoJ0fown2qQhzRZJcxmja_cK8S-OdE8ahKUdTHvTCSxe3FZHAUPhgmG9YOYcCW-PF5Fy0XoflzX7cI5sZZmOYuFXhQaWChwC21aM8XxEjQMUK-BXnEhvNhgJTwjJd12ZMM",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHggzZZ3PIzPdNxQ0WtsiTk05L5CKGBposHii_qxcdzIcJGV2iBrpT5avPNLzpkEpiSMFcKr1gtYJ9ooarv7dFG6UPM_13iDqNQWDE1C93-F-SqtyEOqNl5u84baVuEwqrjntnRUvfeqwlWx2YehCgG77nw4Ug7uoLvpQo9P8H",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBglMu5aRfqRIzKW7IBzOYfq4muo6dNnG9pw762waoJ0fown2qQhzRZJcxmja_cK8S-OdE8ahKUdTHvTCSxe3FZHAUPhgmG9YOYcCW-PF5Fy0XoflzX7cI5sZZmOYuFXhQaWChwC21aM8XxEjQMUK-BXnEhvNhgJTwjJd12ZMM",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "The Ultimate Guide to Web Search APIs for AI Agents - Matt Collins",
-            "content": "Major LLM providers including Anthropic with Claude, OpenAI, Google with Gemini, and Grok each now support an option that effectively allows their model to do…",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/gr5OVYyKzfgUOAdoEC_QonBRkKiUrIKA2mVIMgPFi58/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/bWF0dGNvbGxpbnMu/bmV0L3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI2LzA2L3dlYi1z/ZWFyY2gtYXBpcy53/ZWJw",
-            "publishedDate": null,
-            "pubdate": null,
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              4
-            ],
-            "score": 0.25,
-            "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBg_ut5317sUJ0rRZhmlbQlqf0nZNpBco4tTonhrLLTCGPy-YsNaRKGEvkmy2OmbUZHtKjN50R-jGmjG8T0KUAS9tIumim9L3ITeeb2KYiIs1JDRm3oCOtPWJq-LFTknSo2AvbsngsXWUC8pA-Ug2W9H95QwFtLDp1x76x5Anf3_eHw3qOv1FuOwg",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBg_ut5317sUJ0rRZhmlbQlqf0nZNpBco4tTonhrLLTCGPy-YsNaRKGEvkmy2OmbUZHtKjN50R-jGmjG8T0KUAS9tIumim9L3ITeeb2KYiIs1JDRm3oCOtPWJq-LFTknSo2AvbsngsXWUC8pA-Ug2W9H95QwFtLDp1x76x5Anf3_eHw3qOv1FuOwg",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHggzZZ3PIzPdNxQ0WtsiTk05L5CKGBposHii_qxcdzIcJGV2iBrpT5avPNLzpkEpiSMFcKr1gtYJ9ooarv7dFG6UPM_13iDqNQWDE1C93-F-SqtyEOqNl5u84baVuEwqrjntnRUvfeqwlWx2YehCgG77nw4Ug7uoLvpQo9P8H",
               "",
               "",
               ""
@@ -4482,16 +4446,52 @@
             "open_group": false,
             "close_group": false,
             "positions": [
-              5
+              4
             ],
-            "score": 0.2,
+            "score": 0.25,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBhAjM2HSjHvKXKrYMctPMx9QHIDKmqeAnqayxcX3YgB1JQqQafz5NibfwSPQVPfDlHHsc0gAO1anGqjsaCRq-ONo1EOqAaMUzFhRHCsp80tif1TJlrewOA_RdOUQwf3DT5U8Ef8we9ngPnWrG6FZDxTyGdcQePm0C",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHgxpgSS4j2lIx8negTzY8bRHCsQSWgvCEZZcp4BYLmo15xkN9h_6dbubQEVP2QAytbTgKicxlIFLDejCeo4XjM5DZYrhJZ9MY9t9bH6ufSrlgFsQLpacZXPM3McccbuWd97-ozPP-sgIb8F_JcAXLu_DrVPiMBv0H",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBhAjM2HSjHvKXKrYMctPMx9QHIDKmqeAnqayxcX3YgB1JQqQafz5NibfwSPQVPfDlHHsc0gAO1anGqjsaCRq-ONo1EOqAaMUzFhRHCsp80tif1TJlrewOA_RdOUQwf3DT5U8Ef8we9ngPnWrG6FZDxTyGdcQePm0C",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHgxpgSS4j2lIx8negTzY8bRHCsQSWgvCEZZcp4BYLmo15xkN9h_6dbubQEVP2QAytbTgKicxlIFLDejCeo4XjM5DZYrhJZ9MY9t9bH6ufSrlgFsQLpacZXPM3McccbuWd97-ozPP-sgIb8F_JcAXLu_DrVPiMBv0H",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "Summary of Web Search Options for Local LLMs｜npaka",
+            "content": "・Brave Search ・Codex Hosted Search ・DuckDuckGo ・Exa ・Firecrawl ・Gemini ・Grok ・Kimi ・MiniMax Search ・Ollama Web Search ・Parallel ・Perplexity ・SearXNG ・Tavily",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://imgs.search.brave.com/yc5W1c9v5j0Ea-W9RM4v1BBd1gds6rTjeQmFKnMxhN0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuc3Qtbm90ZS5j/b20vcHJvZHVjdGlv/bi91cGxvYWRzL2lt/YWdlcy8zMTc3MjA0/MzkvcmVjdGFuZ2xl/X2xhcmdlX3R5cGVf/Ml80NzA3ZjEyMTFi/ZmQ3YWNmYjA5YzBh/MzU4Yjk1NTZjZC5w/bmc_Zml0PWJvdW5k/cyZhbXA7cXVhbGl0/eT04NSZhbXA7d2lk/dGg9MTI4MA",
+            "publishedDate": "2026-10-02T02:06:00",
+            "pubdate": "2026-10-02 02:06:00",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              5
+            ],
+            "score": 0.2,
+            "category": "general",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHhPbB8UWXNWRXysHjlEigJ41M9-0g-XYXSd2vJKPVI5bC0MYQMavuBUd4JB9fX2mMHX_Gqe75dwYefNegSHRZg0O7ddmGKaALH3BNqv0e0xt6PXiPYgBKpWtFYVSkC8m60jGCqUVI8QJHU3gyJWAtD7-FlTfUxgbTGmmftLDrcKAA",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHhPbB8UWXNWRXysHjlEigJ41M9-0g-XYXSd2vJKPVI5bC0MYQMavuBUd4JB9fX2mMHX_Gqe75dwYefNegSHRZg0O7ddmGKaALH3BNqv0e0xt6PXiPYgBKpWtFYVSkC8m60jGCqUVI8QJHU3gyJWAtD7-FlTfUxgbTGmmftLDrcKAA",
               "",
               "",
               ""
@@ -4527,8 +4527,8 @@
           },
           {
             "template": "default.html",
-            "title": "LLM联网搜索技能安装全指南火山引擎AI工具实操",
-            "content": "2026年4月9日 ... 2. 方案2：Web Search（联网内容插件）API接入#. Web Search插件可通过Responses API为LLM接入实时网络信息，无需自行开发搜索引擎：. 调用火山引擎 ...",
+            "title": "What is the most effective way to have your local LLM search the web?",
+            "content": "2025年9月6日 ... You can use Cherry Studio for Internet access; it's free and open‑source, compatible with LmStudio and Ollama. By connecting an external API you ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
@@ -4550,12 +4550,12 @@
             ],
             "score": 0.2,
             "category": "general",
-            "url": "https://www.volcengine.com/article/39536",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1n9sod7/what_is_the_most_effective_way_to_have_your_local/",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "www.volcengine.com",
-              "/article/39536",
+              "www.reddit.com",
+              "/r/LocalLLaMA/comments/1n9sod7/what_is_the_most_effective_way_to_have_your_local/",
               "",
               "",
               ""
@@ -4627,42 +4627,6 @@
           },
           {
             "template": "default.html",
-            "title": "Characterizing Web Search by Conversational LLM Agents - arXiv",
-            "content": "2026年9月16日 ... Title:Characterizing Web Search by Conversational LLM Agents: From Search Decisions and Strategies to Results and Responses ... Abstract: ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              6
-            ],
-            "score": 0.16666666666666666,
-            "category": "general",
-            "url": "https://arxiv.org/abs/2609.19244",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "arxiv.org",
-              "/abs/2609.19244",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
             "title": "GitHub - Alessandro-Pang/ollama-web-search: LLM ...",
             "content": "LLM Web Search 是一个结合大语言模型与网络搜索功能的智能问答应用，通过整合 LLM 模型与 SearXNG 搜索 API，实现了高效、准确的网络信息检索与智能回答。 项目采用现代化的蓝紫色主题设计，提供了简洁优雅的用户界面，支持 Markdown 渲染，适配深色/浅色模式。",
             "img_src": "",
@@ -4727,8 +4691,8 @@
           },
           {
             "template": "default.html",
-            "title": "无需代理的LLM 网络搜索引擎开源了！ - 知乎专栏",
-            "content": "2025年5月5日 ... 项目简介一款无需代理、支持多搜索引擎的LLM 网络检索工具正式开源。 —— proxyless-llm-websearch 该工具集成了多搜索引擎支持、网页解析+爬取能力， ...",
+            "title": "GitHub - InternLM/MindSearch: An LLM-based Multi-agent ...",
+            "content": "An LLM-based Multi-agent Framework of Web Search Engine (like Perplexity.ai Pro and SearchGPT) - InternLM/MindSearch.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
@@ -4750,12 +4714,12 @@
             ],
             "score": 0.14285714285714285,
             "category": "general",
-            "url": "https://zhuanlan.zhihu.com/p/1902806926141686494",
+            "url": "https://github.com/InternLM/MindSearch",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "zhuanlan.zhihu.com",
-              "/p/1902806926141686494",
+              "github.com",
+              "/InternLM/MindSearch",
               "",
               "",
               ""
@@ -4798,112 +4762,32 @@
             ]
           },
           {
+            "url": "https://ml.quora.com/",
+            "title": "Quora - അറിവ് പങ്കിടാനും ലോകത്തെ നന്നായി …",
+            "content": "അറിവ് നേടാനും പങ്കിടാനുമുള്ള ഒരിടമാണ് Quora. ചോദ്യങ്ങ ...阅读更多",
+            "engine": "bing",
             "template": "default.html",
-            "title": "How to Connect Your Local LLM with Web Search Data",
-            "content": "This blog will show you how to give a local LLM access to real-time web data.",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/pzScbqj6jr4IV0u01SbklERLgRgDiPbRxN5FU6TCzeE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zdG9y/YWdlLmdob3N0Lmlv/L2MvYTUvMDAvYTUw/MDQ5NzctMGRkMi00/YmNkLTkyOTItZGQw/ZTA1ZDRjNTllL2Nv/bnRlbnQvaW1hZ2Vz/L3NpemUvdzEyMDAv/MjAyNi8wNS9kb3du/bG9hZC0tMS0tMS5w/bmc",
-            "publishedDate": "2026-06-03T21:37:30",
-            "pubdate": "2026-06-03 21:37:30",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              6
-            ],
-            "score": 0.16666666666666666,
-            "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBhV_coZHJYMiSqsgDVUlCFfY_P7SM8qNJgNtRvsU9mhXcqPzlwRqytusC7pNN2wur_zAupr4wkW88uybedq1p_YL8OIvzGeqaSRcYk1_Tr72hcKDwg6Gog0ytWG43vsJbiJOMaGS9Q4J_osw7cySZqB7XVAEhOZ4dT9o_IJwg7wHTJdzSEeEv61Numl65RUwEQMM9K9Feap8JEhKk-BTzygw",
-            "engine": "brave",
             "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBhV_coZHJYMiSqsgDVUlCFfY_P7SM8qNJgNtRvsU9mhXcqPzlwRqytusC7pNN2wur_zAupr4wkW88uybedq1p_YL8OIvzGeqaSRcYk1_Tr72hcKDwg6Gog0ytWG43vsJbiJOMaGS9Q4J_osw7cySZqB7XVAEhOZ4dT9o_IJwg7wHTJdzSEeEv61Numl65RUwEQMM9K9Feap8JEhKk-BTzygw",
+              "https",
+              "ml.quora.com",
+              "/",
               "",
               "",
               ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "Summary of Web Search Options for Local LLMs｜npaka",
-            "content": "・Brave Search ・Codex Hosted Search ・DuckDuckGo ・Exa ・Firecrawl ・Gemini ・Grok ・Kimi ・MiniMax Search ・Ollama Web Search ・Parallel ・Perplexity ・SearXNG ・Tavily",
+            ],
             "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/yc5W1c9v5j0Ea-W9RM4v1BBd1gds6rTjeQmFKnMxhN0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuc3Qtbm90ZS5j/b20vcHJvZHVjdGlv/bi91cGxvYWRzL2lt/YWdlcy8zMTc3MjA0/MzkvcmVjdGFuZ2xl/X2xhcmdlX3R5cGVf/Ml80NzA3ZjEyMTFi/ZmQ3YWNmYjA5YzBh/MzU4Yjk1NTZjZC5w/bmc_Zml0PWJvdW5k/cyZhbXA7cXVhbGl0/eT04NSZhbXA7d2lk/dGg9MTI4MA",
-            "publishedDate": "2026-10-02T02:06:00",
-            "pubdate": "2026-10-02 02:06:00",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
+            "thumbnail": "",
             "priority": "",
             "engines": [
-              "brave"
+              "bing"
             ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              7
-            ],
-            "score": 0.14285714285714285,
-            "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBhr-03h3QppFRwVdpgJalYOygN4DMBChjFDzD6EPs76TraDt9OsBXgpvnaRVsWCsh0AaAiDFNkwg1D0plQeh8_DNeeaEsCuYNtYhk2bmpbaWct6VgRseNBi--1DI87Hrni21Vy7Ue32V8_8iICKZRW3cW2ib2sb_AaWjqCA7IBX4O",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBhr-03h3QppFRwVdpgJalYOygN4DMBChjFDzD6EPs76TraDt9OsBXgpvnaRVsWCsh0AaAiDFNkwg1D0plQeh8_DNeeaEsCuYNtYhk2bmpbaWct6VgRseNBi--1DI87Hrni21Vy7Ue32V8_8iICKZRW3cW2ib2sb_AaWjqCA7IBX4O",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "You.com | LLM Web Search API: Connecting Language Models to Live ...",
-            "content": "An LLM web search API is a search interface built for large language models.",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/q8g1UKd81mhwnjBG_s3fDgEzO7sOsWsV3DnkZ8X9oJE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/ODdmMmRjYTBjYmU2/MWRmNzQ2NzBkNWIv/NmE4MzVlYWM3NTdk/NGQ5YWU4MDRkNzU4/XzguMTkuMjZfTExN/JTIwV2ViJTIwU2Vh/cmNoJTIwQVBJJTIw/Q29ubmVjdGluZyUy/MExhbmd1YWdlJTIw/TW9kZWxzJTIwdG8l/MjBMaXZlJTIwV2Vi/JTIwRGF0YS5wbmc",
-            "publishedDate": "2026-10-19T16:02:24",
-            "pubdate": "2026-10-19 16:02:24",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
             "positions": [
               8
             ],
             "score": 0.125,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBh7fNx2sOFVd9gR-of87d9hsQi7HADivU8DBIssdkbFOVL2jUz77ac_3m129inlioVwCSZy4aEWwtwSkBcG6ZIFa6gTicEZ4n6W2Z2OOHgjLeicLQ3AWQT15ytV-H6s0Ob9nDZ4cDLshJIOrNqcZin3GqkDlUq3E9hmXhGLZnKh4J",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBh7fNx2sOFVd9gR-of87d9hsQi7HADivU8DBIssdkbFOVL2jUz77ac_3m129inlioVwCSZy4aEWwtwSkBcG6ZIFa6gTicEZ4n6W2Z2OOHgjLeicLQ3AWQT15ytV-H6s0Ob9nDZ4cDLshJIOrNqcZin3GqkDlUq3E9hmXhGLZnKh4J",
-              "",
-              "",
-              ""
-            ]
+            "publishedDate": null,
+            "iframe_src": null
           },
           {
             "template": "default.html",
@@ -4926,9 +4810,9 @@
             "open_group": false,
             "close_group": false,
             "positions": [
-              9
+              6
             ],
-            "score": 0.1111111111111111,
+            "score": 0.16666666666666666,
             "category": "general",
             "url": "https://parallel.ai/products/search",
             "engine": "google cse",
@@ -4936,6 +4820,78 @@
               "https",
               "parallel.ai",
               "/products/search",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "The Ultimate Guide to Web Search APIs for AI Agents - Matt Collins",
+            "content": "Major LLM providers including Anthropic with Claude, OpenAI, Google with Gemini, and Grok each now support an option that effectively allows their model to do…",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://imgs.search.brave.com/gr5OVYyKzfgUOAdoEC_QonBRkKiUrIKA2mVIMgPFi58/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/bWF0dGNvbGxpbnMu/bmV0L3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI2LzA2L3dlYi1z/ZWFyY2gtYXBpcy53/ZWJw",
+            "publishedDate": null,
+            "pubdate": null,
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              6
+            ],
+            "score": 0.16666666666666666,
+            "category": "general",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHhUakjtZOcnpY8BxHvEChBbGsWn88ACmGhwf8UQwwsTLw8CYBoWmcHO-wUBjNJh98ZaNEYZM7G9NtLb9Y8wC6fnG-t6hzw_-o2aenpdsZ1VH3bYYKq_khSVjD_4dE031-iETjpLHC2unAVaf9lCnQG9JBnnpjUbpqMPcCPGD1DmPYulVZLZPatAU",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHhUakjtZOcnpY8BxHvEChBbGsWn88ACmGhwf8UQwwsTLw8CYBoWmcHO-wUBjNJh98ZaNEYZM7G9NtLb9Y8wC6fnG-t6hzw_-o2aenpdsZ1VH3bYYKq_khSVjD_4dE031-iETjpLHC2unAVaf9lCnQG9JBnnpjUbpqMPcCPGD1DmPYulVZLZPatAU",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "How to Connect Your Local LLM with Web Search Data",
+            "content": "This blog will show you how to give a local LLM access to real-time web data.",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://imgs.search.brave.com/pzScbqj6jr4IV0u01SbklERLgRgDiPbRxN5FU6TCzeE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zdG9y/YWdlLmdob3N0Lmlv/L2MvYTUvMDAvYTUw/MDQ5NzctMGRkMi00/YmNkLTkyOTItZGQw/ZTA1ZDRjNTllL2Nv/bnRlbnQvaW1hZ2Vz/L3NpemUvdzEyMDAv/MjAyNi8wNS9kb3du/bG9hZC0tMS0tMS5w/bmc",
+            "publishedDate": "2026-06-03T21:37:30",
+            "pubdate": "2026-06-03 21:37:30",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              7
+            ],
+            "score": 0.14285714285714285,
+            "category": "general",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHhnwGqfegwhS9bH0OatSgSlzPtWUr5Mnau2ZCIPH7DEM9Ll0VappT85-cuYknIFoUaOz2tUo8p0Y5VQ0R8C8CxL9cCtVE9uNF1cQQGiLimBlnihh2dpLQMSNNpYihygD08HEgg6JP_e-HkqkqVYCtZDmIyJbdHUxcxUFB0OfMhIJ8n3r0-WkKCy_A27taqx3dVfi0VoTFfPEgbqxFl2DLiAA",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHhnwGqfegwhS9bH0OatSgSlzPtWUr5Mnau2ZCIPH7DEM9Ll0VappT85-cuYknIFoUaOz2tUo8p0Y5VQ0R8C8CxL9cCtVE9uNF1cQQGiLimBlnihh2dpLQMSNNpYihygD08HEgg6JP_e-HkqkqVYCtZDmIyJbdHUxcxUFB0OfMhIJ8n3r0-WkKCy_A27taqx3dVfi0VoTFfPEgbqxFl2DLiAA",
               "",
               "",
               ""
@@ -4962,16 +4918,16 @@
             "open_group": false,
             "close_group": false,
             "positions": [
-              9
+              8
             ],
-            "score": 0.1111111111111111,
+            "score": 0.125,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBiEoz3VeUD0Jq75lzzxvVNCV-odZp6keKEJB3odO-FfE3fwwawWqrynzWKlZY9sqJf4_Al92e8zTnkcG9m6dembeTnY8YrfhFueFLe1-1Dr3LAEb19t-r6COJuW3PIpyHDosRHLS7ZZNTBYPP9n-sPBRCeJfU5dS8F2nD4yKUUfUhmls3tKEZQLjeAYPhuOixrVMWaLAFU_OErQM",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHh-fKVmDMnZEq6cPcnTSTz027UF0A4Rq2qQOTAc_T_4QbT5o4fQ5qhfUZ5XQiToGTgDPeeSTxK01lIJuU6_z8j7Le9c7VGjZz9mZEGDUfK1yI2DCLbg7w-1Pnz0VHjJDV9fPqKak40qTXN01_QdpgwDtt4TRYy4_0ujJtayiFHBgEniZ_TfDLE0M4gG0s_389Dfi5UEwrmhHtSAA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBiEoz3VeUD0Jq75lzzxvVNCV-odZp6keKEJB3odO-FfE3fwwawWqrynzWKlZY9sqJf4_Al92e8zTnkcG9m6dembeTnY8YrfhFueFLe1-1Dr3LAEb19t-r6COJuW3PIpyHDosRHLS7ZZNTBYPP9n-sPBRCeJfU5dS8F2nD4yKUUfUhmls3tKEZQLjeAYPhuOixrVMWaLAFU_OErQM",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHh-fKVmDMnZEq6cPcnTSTz027UF0A4Rq2qQOTAc_T_4QbT5o4fQ5qhfUZ5XQiToGTgDPeeSTxK01lIJuU6_z8j7Le9c7VGjZz9mZEGDUfK1yI2DCLbg7w-1Pnz0VHjJDV9fPqKak40qTXN01_QdpgwDtt4TRYy4_0ujJtayiFHBgEniZ_TfDLE0M4gG0s_389Dfi5UEwrmhHtSAA",
               "",
               "",
               ""
@@ -4979,12 +4935,48 @@
           },
           {
             "template": "default.html",
-            "title": "突破本地大模型的知识边界：LLM Web Search让AI拥有实时搜索能力",
-            "content": "2026年6月18日 ... ... LLM Web Search要解决的核心问题——通过为本地语言模型赋能实时网页搜索能力，让AI助手真正具备与时俱进的信息获取能力。## 本地AI的困境与现实世界的 ...",
+            "title": "You.com | LLM Web Search API: Connecting Language Models to Live ...",
+            "content": "An LLM web search API is a search interface built for large language models.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRdOuhBXeG9dyIoMJfeAxcf3QiHYQ7AGIcnrt6_6dbgBtRrsHIzNti9VMAI",
+            "thumbnail": "https://imgs.search.brave.com/q8g1UKd81mhwnjBG_s3fDgEzO7sOsWsV3DnkZ8X9oJE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/ODdmMmRjYTBjYmU2/MWRmNzQ2NzBkNWIv/NmE4MzVlYWM3NTdk/NGQ5YWU4MDRkNzU4/XzguMTkuMjZfTExN/JTIwV2ViJTIwU2Vh/cmNoJTIwQVBJJTIw/Q29ubmVjdGluZyUy/MExhbmd1YWdlJTIw/TW9kZWxzJTIwdG8l/MjBMaXZlJTIwV2Vi/JTIwRGF0YS5wbmc",
+            "publishedDate": "2026-10-19T16:02:24",
+            "pubdate": "2026-10-19 16:02:24",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              9
+            ],
+            "score": 0.1111111111111111,
+            "category": "general",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHiOkTcIISrN31h9SnXVTmd1nRcZNFj603PhsBnPN8DxeH8jBCpPUWRJiY478NpxB2dRUYaqihmIUoi10I6A_-Lh7aL4At2KKCXtewie5Zin8uVfXoIQLQ06AxRdsnqmyUnaZF-jWJXKwgSM3SqgvIQy7YLnC1tKYJLLmTkDfWpOsG",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHiOkTcIISrN31h9SnXVTmd1nRcZNFj603PhsBnPN8DxeH8jBCpPUWRJiY478NpxB2dRUYaqihmIUoi10I6A_-Lh7aL4At2KKCXtewie5Zin8uVfXoIQLQ06AxRdsnqmyUnaZF-jWJXKwgSM3SqgvIQy7YLnC1tKYJLLmTkDfWpOsG",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "How to use website search functionality with my LLM - Beginners",
+            "content": "2025年1月11日 ... One is to process the results of a normal web search using a programming language such as Python and pass the results to LLM yourself. The other ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCJhAqgLBMLOu6T0tWnFq-0CMlQf0zcK9QURRYCGCBLKwYApYiIYYOBxY",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -5002,12 +4994,12 @@
             ],
             "score": 0.1,
             "category": "general",
-            "url": "https://blog.csdn.net/gitblog_00343/article/details/162096300",
+            "url": "https://discuss.huggingface.co/t/how-to-use-website-search-functionality-with-my-llm/135257",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "blog.csdn.net",
-              "/gitblog_00343/article/details/162096300",
+              "discuss.huggingface.co",
+              "/t/how-to-use-website-search-functionality-with-my-llm/135257",
               "",
               "",
               ""
@@ -5038,12 +5030,12 @@
             ],
             "score": 0.1,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBidloQFqfJQ6bgkle3RiOqrThLECic9Rwg67CvS410anzR94AYU2kXmKCEHOYy_L-xNtgJYt_NTvqTSBOcraBiOh75b0RG5l3g2wh5EjgoVBKe0c4BxCQ0lY9KoQNuaFm1lnm6PtsR0gDsRQBy1mFlgX3PcbMu5zVxLpq5RdkZ1FWUl8D",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHiUFM5PcgVKRaH-w1XGFgvyNx1GeCf1NO7LZEvx6FWc8Br69DQhLQdRU6Mum2IR9JAhedEKHMMQLQ63k_sbI8iUfdvaQysrKi6HY32HMZi_6mhstG8rZ7H2Vy15CapBFtI8HMFj8atAWWRMwjdir8LI52expZiyLKgOicAMhQyxYx_XAP",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBidloQFqfJQ6bgkle3RiOqrThLECic9Rwg67CvS410anzR94AYU2kXmKCEHOYy_L-xNtgJYt_NTvqTSBOcraBiOh75b0RG5l3g2wh5EjgoVBKe0c4BxCQ0lY9KoQNuaFm1lnm6PtsR0gDsRQBy1mFlgX3PcbMu5zVxLpq5RdkZ1FWUl8D",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHiUFM5PcgVKRaH-w1XGFgvyNx1GeCf1NO7LZEvx6FWc8Br69DQhLQdRU6Mum2IR9JAhedEKHMMQLQ63k_sbI8iUfdvaQysrKi6HY32HMZi_6mhstG8rZ7H2Vy15CapBFtI8HMFj8atAWWRMwjdir8LI52expZiyLKgOicAMhQyxYx_XAP",
               "",
               "",
               ""
@@ -5051,12 +5043,12 @@
           },
           {
             "template": "default.html",
-            "title": "OpenAI、Claude、Perplexity 三大AI 搜尋(web search) API 串接指南",
-            "content": "2025年9月14日 ... 本文比較OpenAI、Claude、Perplexity三大AI搜尋API（web search），包含規格、串接方式、重要參數、使用限制。本文將以Python 為例，助你整合LLM與網 ...",
+            "title": "Tavily",
+            "content": "Tavily is the real‑time search engine for AI agents — Fast and secure APIs for web search and content extraction.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRE19ufaXLk8oGMbpf8p3R7e43gWLZyG7dowkZBykwCaaI9Ey7urrnoAuc7",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS2h-8_QXMSAIbf9K3rn7dBP3beBjE15RGsQ2W--5roGS5WXi8wlk1Rc4g",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -5074,12 +5066,12 @@
             ],
             "score": 0.09090909090909091,
             "category": "general",
-            "url": "https://vocus.cc/article/68c66ac0fd89780001f57952",
+            "url": "https://tavily.com/",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "vocus.cc",
-              "/article/68c66ac0fd89780001f57952",
+              "tavily.com",
+              "/",
               "",
               "",
               ""
@@ -5087,14 +5079,14 @@
           },
           {
             "template": "default.html",
-            "title": "Native Web Search | LLM Gateway Docs",
-            "content": "How It Works: If needed, the model performs web searches to gather current information · The model synthesizes the search results and generates a response",
+            "title": "r/LocalLLaMA on Reddit: Has anybody successfully implemented web ...",
+            "content": "There are 3 options that I have found, they all work. TextGenerationWebui - web_search extension (there is also a DuckDuckGO clone in github)",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/3tScJX2uMAfiXXwybiUCYf0yxX1OorXdDlbtvZv31XI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kb2Nz/LmxsbWdhdGV3YXku/aW8vZG9jcy1vZy9m/ZWF0dXJlcy93ZWIt/c2VhcmNoL2ltYWdl/LnBuZw",
-            "publishedDate": "2026-12-02T03:54:32",
-            "pubdate": "2026-12-02 03:54:32",
+            "thumbnail": "https://imgs.search.brave.com/y5_mfqoNEjfSW9K4WGs6fXyLnV9NeCwZydyS0yVrnD4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zaGFy/ZS5yZWRkLml0L3By/ZXZpZXcvcG9zdC8x/ODBqejB4",
+            "publishedDate": "2023-11-21T15:46:06",
+            "pubdate": "2023-11-21 15:46:06",
             "length": null,
             "views": "",
             "author": "",
@@ -5110,76 +5102,12 @@
             ],
             "score": 0.09090909090909091,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBisZa253x_O7A8xvCkxr21iVlsoQaLpV46Sy5GTR4g-_4vMQlBnzt-JQ_YEO4V6iz7VMaJhNzuJxPATL2qwPOMnifMRilu2ELLZi98s0TpTEAi605H9LkQfE0KzV39CKA5r-YhUTwv2dFnlkNte4ikTpd-PL8XxXy2yC7La6IOgioQgc",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHihLjn2wPQMil4f9WJ0Tz_qDS3q5ZzndA0Qel7UvIW4BbDnOw3n3H97QxoTgbRt5aAbozlCrnza8lVB6ncL4Hkxx4s3pf6nibBDK6jjxi7GXs197b8CcnL_AUwDX3vU4Yxx7IrvcZt3U9otbaoNpNNKXufanFbJ0J5AEWpJo7-mH6sZFAb3lYvY0byPfpH8Z4xQpdKQ8qjmvQfl570m4kteaWByfhpL5UtlmqC2YBsCDUVg4",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBisZa253x_O7A8xvCkxr21iVlsoQaLpV46Sy5GTR4g-_4vMQlBnzt-JQ_YEO4V6iz7VMaJhNzuJxPATL2qwPOMnifMRilu2ELLZi98s0TpTEAi605H9LkQfE0KzV39CKA5r-YhUTwv2dFnlkNte4ikTpd-PL8XxXy2yC7La6IOgioQgc",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "url": "https://ml.quora.com/",
-            "title": "Quora - അറിവ് പങ്കിടാനും ലോകത്തെ നന്നായി …",
-            "content": "അറിവ് നേടാനും പങ്കിടാനുമുള്ള ഒരിടമാണ് Quora. ചോദ്യങ്ങ ...",
-            "engine": "bing",
-            "template": "default.html",
-            "parsed_url": [
-              "https",
-              "ml.quora.com",
-              "/",
-              "",
-              "",
-              ""
-            ],
-            "img_src": "",
-            "thumbnail": "",
-            "priority": "",
-            "engines": [
-              "bing"
-            ],
-            "positions": [
-              8
-            ],
-            "score": 0.125,
-            "category": "general",
-            "publishedDate": null,
-            "iframe_src": null
-          },
-          {
-            "template": "default.html",
-            "title": "Best local LLM for web search : r/LocalLLaMA - Reddit",
-            "content": "2026年4月18日 ... Any decent model will do solid web search if you provide it with the right tools. I gave my researchers searXNG , so that I don't have to rely ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              8
-            ],
-            "score": 0.125,
-            "category": "general",
-            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sp6qy7/best_local_llm_for_web_search/",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "www.reddit.com",
-              "/r/LocalLLaMA/comments/1sp6qy7/best_local_llm_for_web_search/",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHihLjn2wPQMil4f9WJ0Tz_qDS3q5ZzndA0Qel7UvIW4BbDnOw3n3H97QxoTgbRt5aAbozlCrnza8lVB6ncL4Hkxx4s3pf6nibBDK6jjxi7GXs197b8CcnL_AUwDX3vU4Yxx7IrvcZt3U9otbaoNpNNKXufanFbJ0J5AEWpJo7-mH6sZFAb3lYvY0byPfpH8Z4xQpdKQ8qjmvQfl570m4kteaWByfhpL5UtlmqC2YBsCDUVg4",
               "",
               "",
               ""
@@ -5250,9 +5178,45 @@
             "iframe_src": null
           },
           {
+            "template": "default.html",
+            "title": "LLM-side Web Search tool — Dataiku DSS 15 documentation",
+            "content": "LLM-side Web Search lets AI models retrieve up-to-date information from the Web without requiring a separate search integration. Search is performed by the ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              9
+            ],
+            "score": 0.1111111111111111,
+            "category": "general",
+            "url": "https://doc.dataiku.com/dss/latest/agents/tools/llm-side-web-search.html",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "doc.dataiku.com",
+              "/dss/latest/agents/tools/llm-side-web-search.html",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
             "url": "https://careers.quora.com/",
             "title": "Quora Careers",
-            "content": "Quora is a global knowledge sharing platform with hundreds of millions of monthly unique visitors, connecting writers who have …",
+            "content": "Quora is a global knowledge sharing platform with hundreds of millions of monthly unique visitors, connecting writers who have …阅读更多",
             "engine": "bing",
             "template": "default.html",
             "parsed_url": [
@@ -5308,6 +5272,114 @@
               "https",
               "docs.bigmodel.cn",
               "/cn/guide/tools/web-search",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "LLM Context - Brave Search API",
+            "content": "Traditional Web Search returns titles and short snippets for a results page. LLM Context returns extracted page chunks and source metadata in a shape and length ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              14
+            ],
+            "score": 0.07142857142857142,
+            "category": "general",
+            "url": "https://api-dashboard.search.brave.com/documentation/services/llm-context",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "api-dashboard.search.brave.com",
+              "/documentation/services/llm-context",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "How LLMs Do Web Search - Mantra Ideas",
+            "content": "2025年8月6日 ... How LLMs Do Web Search · What Are LLMs? · Custom Sites (Given in Prompt): When you give an LLM specific websites to check, it's like giving it a ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              19
+            ],
+            "score": 0.05263157894736842,
+            "category": "general",
+            "url": "https://mantraideas.com/insights/llm-web-search",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "mantraideas.com",
+              "/insights/llm-web-search",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "Look It Up: Analysing Internal Web Search Capabilities of Modern LLMs",
+            "content": "Frontier models from OpenAI and Anthropic now ship with built-in web search tools that allow models to autonomously issue retrieval requests during inference (OpenAI, 2025; Anthropic, 2025).",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "",
+            "publishedDate": null,
+            "pubdate": null,
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "brave"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              20
+            ],
+            "score": 0.05,
+            "category": "general",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHk_NyNUZugBkOWQhpS96FBCm3DrKynoWFhP6tyaavGrfejn7xxmbLGMZxpLWx1-NsHiTYRO-ktog0N4cvJ3Pyy69hsfWOmhlNMuIP9YyJcMmb9LxiFo9SYqxXXG4VssSLusCbERymc30UGIxq_cwmMjrY8tkJAQ",
+            "engine": "brave",
+            "parsed_url": [
+              "http",
+              "",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHk_NyNUZugBkOWQhpS96FBCm3DrKynoWFhP6tyaavGrfejn7xxmbLGMZxpLWx1-NsHiTYRO-ktog0N4cvJ3Pyy69hsfWOmhlNMuIP9YyJcMmb9LxiFo9SYqxXXG4VssSLusCbERymc30UGIxq_cwmMjrY8tkJAQ",
               "",
               "",
               ""
@@ -5374,12 +5446,12 @@
             ],
             "score": 0.08333333333333333,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBiwQVnFuScMHiHmsvs5S7DTsMK-0F8yDpJn2c_SS1g389qN93ofgPkGIexfb4XuTEhFpFKmiWTC451nQTo6V_5KMDku0kjzfVWL6QJ3D6D4TQO-Q5KphLEVW1UB9mLWBMVwuBDVgoDcYh--frCvh2Jb7dTU6uGOYXXFBqDQ",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHi_8MaMJ_-T8NRoL51qVav1crVupGJ6FqQJnObxGjiPdb_zOsmVjvWWSQKYVmMxLrI53D3pG5QGMBaTMaEUHebH89HEdElMjTKbbmCDZZivRMfZTQNdZVjyV8JGiUs8qUjSvq_jR-sDDItLv4shp8g2p_9g5qMrf8E4YJAQ",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBiwQVnFuScMHiHmsvs5S7DTsMK-0F8yDpJn2c_SS1g389qN93ofgPkGIexfb4XuTEhFpFKmiWTC451nQTo6V_5KMDku0kjzfVWL6QJ3D6D4TQO-Q5KphLEVW1UB9mLWBMVwuBDVgoDcYh--frCvh2Jb7dTU6uGOYXXFBqDQ",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHi_8MaMJ_-T8NRoL51qVav1crVupGJ6FqQJnObxGjiPdb_zOsmVjvWWSQKYVmMxLrI53D3pG5QGMBaTMaEUHebH89HEdElMjTKbbmCDZZivRMfZTQNdZVjyV8JGiUs8qUjSvq_jR-sDDItLv4shp8g2p_9g5qMrf8E4YJAQ",
               "",
               "",
               ""
@@ -5387,12 +5459,12 @@
           },
           {
             "template": "default.html",
-            "title": "How to use website search functionality with my LLM - Beginners",
-            "content": "2025年1月11日 ... One is to process the results of a normal web search using a programming language such as Python and pass the results to LLM yourself. The other ...",
+            "title": "Web Browsing - AnythingLLM Docs",
+            "content": "2026年10月26日 ... Web Browsing tool allows the agent to search on internet and give you answer for your questions. This basically gives LLM the ability to access ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCJhAqgLBMLOu6T0tWnFq-0CMlQf0zcK9QURRYCGCBLKwYApYiIYYOBxY",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTbJhz234gt9-aircKqc29E24GcHzQ4NrKidt10tp0yeF06bKKbQ19hwyA",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -5410,12 +5482,12 @@
             ],
             "score": 0.07692307692307693,
             "category": "general",
-            "url": "https://discuss.huggingface.co/t/how-to-use-website-search-functionality-with-my-llm/135257",
+            "url": "https://docs.anythingllm.com/agent/usage/web-browsing",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "discuss.huggingface.co",
-              "/t/how-to-use-website-search-functionality-with-my-llm/135257",
+              "docs.anythingllm.com",
+              "/agent/usage/web-browsing",
               "",
               "",
               ""
@@ -5446,48 +5518,12 @@
             ],
             "score": 0.07692307692307693,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBjFxAY4WTa9GDyL6qU5ZAt4OTod-pzyP8ncuBwFgc87QRG2mMBQ9k_mBgldgaKKMDHr-jF92Jk9DaQ8YL1-nGjrgJ6USBDBR04jgKFDoRXIfqTLRRc65rBcrzZLo1M5OBQsqq9xmKso9Fr27MQRSOuErST83u3VZRXfSpJgrSIxNiM8XtyX4I",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHjOZNRNvDGQVfN7LtaIGLAufrk1-Tai1J8TqMIAffdrSPo0PvP2CCM3gmieZLUjtWH2U1us2_rh0msYxdIy6zvpcy0YrI8EDPMuHK2fYDJoXLXvNtwPz6aGfPT01j4ECJRsAQ6-cec6lRdk9LD6wpq4o8scX0hJzEn44HOFNIpjcjX4rWJCgN",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBjFxAY4WTa9GDyL6qU5ZAt4OTod-pzyP8ncuBwFgc87QRG2mMBQ9k_mBgldgaKKMDHr-jF92Jk9DaQ8YL1-nGjrgJ6USBDBR04jgKFDoRXIfqTLRRc65rBcrzZLo1M5OBQsqq9xmKso9Fr27MQRSOuErST83u3VZRXfSpJgrSIxNiM8XtyX4I",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "how LLMs search, retrieve and answer with real-time web data",
-            "content": "2026年6月15日 ... When a user asks something that requires recent information, an LLM does not answer only from its internal memory. It can activate search ...",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ-iQlEc7yWfdzaKdCp822L2dF8TNEjoT2lHqEKkyhaboCR8KTw6CSpKyU",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              14
-            ],
-            "score": 0.07142857142857142,
-            "category": "general",
-            "url": "https://carlosortet.com/blog/how-llms-search-retrieve-answer-real-time-web-data",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "carlosortet.com",
-              "/blog/how-llms-search-retrieve-answer-real-time-web-data",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHjOZNRNvDGQVfN7LtaIGLAufrk1-Tai1J8TqMIAffdrSPo0PvP2CCM3gmieZLUjtWH2U1us2_rh0msYxdIy6zvpcy0YrI8EDPMuHK2fYDJoXLXvNtwPz6aGfPT01j4ECJRsAQ6-cec6lRdk9LD6wpq4o8scX0hJzEn44HOFNIpjcjX4rWJCgN",
               "",
               "",
               ""
@@ -5518,12 +5554,12 @@
             ],
             "score": 0.07142857142857142,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBjXw4FRvHCeVplVLETEs_5v-BVKd45urwmgfmk4_aNuwRwUFQpXzWsVsrSpafymPov_sSah_N23ODHvrRJIBUtZAjgVvZQpGL8h_W2-LGXuWWdAUXiCALKPji4A1SWl334onQu_pkkrJwUWwXn2yAU_xiAvAScwTuTC8q8sOlSHvvZv5A_wqlvNzNKZseE97j26lvobGwSDXMeEwXRuY1WVSo6TDE7L30FBEAVCDPQgA",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHjd80newjcpK4hS5b8puVANgYKrkfO9gmxpBAArbj7p7LIQG1Iwj0T5_0-d9K_JUdmN5Bt0IRwzgG-JxL61s19dZ3M8alh3yHoxUBRGWzvqsHR02YaZQt4CrLaLYe7CBNtNiydxzgebYAG5ZRsMc-l8-Ns1bBXwUegMvQGhsBZ5Ai1-vqh-jYZgbeNdigrVD2RAIAgr5jx3Ma-UVeY_ldwEGOCrU1NPPo-HIQ63DcfAU",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBjXw4FRvHCeVplVLETEs_5v-BVKd45urwmgfmk4_aNuwRwUFQpXzWsVsrSpafymPov_sSah_N23ODHvrRJIBUtZAjgVvZQpGL8h_W2-LGXuWWdAUXiCALKPji4A1SWl334onQu_pkkrJwUWwXn2yAU_xiAvAScwTuTC8q8sOlSHvvZv5A_wqlvNzNKZseE97j26lvobGwSDXMeEwXRuY1WVSo6TDE7L30FBEAVCDPQgA",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHjd80newjcpK4hS5b8puVANgYKrkfO9gmxpBAArbj7p7LIQG1Iwj0T5_0-d9K_JUdmN5Bt0IRwzgG-JxL61s19dZ3M8alh3yHoxUBRGWzvqsHR02YaZQt4CrLaLYe7CBNtNiydxzgebYAG5ZRsMc-l8-Ns1bBXwUegMvQGhsBZ5Ai1-vqh-jYZgbeNdigrVD2RAIAgr5jx3Ma-UVeY_ldwEGOCrU1NPPo-HIQ63DcfAU",
               "",
               "",
               ""
@@ -5531,12 +5567,12 @@
           },
           {
             "template": "default.html",
-            "title": "AnythingLLM and You.com bring real-time web search to everyone",
-            "content": "You.com builds the real-time web data layer for AI. Their search APIs are designed for agents and LLMs from the ground up, with results that are structured, ...",
+            "title": "Web search - Ollama documentation",
+            "content": "2025年9月23日 ... A free Ollama account is required. Web search API. Performs a web search for a single query and returns relevant results. Request.",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcT4wGiwaUjYLg14fWHvr0CkDK2KXMTPvijlHoDvVvp9X67Q_n1y7RyHSOQ",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQy4Lt-2fwnk5JhuB_diNOqT_jIdu0fudSRYyEUePT53JQ6e4m5Qt-P3VpA",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -5554,12 +5590,12 @@
             ],
             "score": 0.06666666666666667,
             "category": "general",
-            "url": "https://anythingllm.com/blog/you-com-search",
+            "url": "https://docs.ollama.com/capabilities/web-search",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "anythingllm.com",
-              "/blog/you-com-search",
+              "docs.ollama.com",
+              "/capabilities/web-search",
               "",
               "",
               ""
@@ -5590,12 +5626,12 @@
             ],
             "score": 0.06666666666666667,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBjgniPP2BFVLXTj-cJlcznU2p6PXMExrA7n1kJs7scQU4BCoMQ8dYb-Qw5S6ybQgnmOAlMrCeM1OzJMKlIt2B6enL93mOJdG1X9pEWEOpYDS5k-HKpUa6Jz4fvqg4sWYFeZhxfNUkpRoHvh3TW78FNH_PNeLhaBPsFS2pibkwoRFmsL9bGI5ufT6iTrsJvRY6QgqWek9qcUYkjZYP27d_nwI",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHjrSYTvX98z_dlSH-HJKqXf1T4g578YitoeC0mJssm04QY7h6g7IPNqaGpCOKmHJ0SD_yK-6H69VGOqMdHLI3GQDqH6fw71HN24ENjdGNs2yZDLxknmZGdWdO8290k_4KxjWCSykvESH4y6Pd1o_pKqE9oUNjlCavrGHq_-eyU9eJ1H1lzy4O6-QnoFKo1UH-RRcCTwE4InDE1GPdaJE3YQ0",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBjgniPP2BFVLXTj-cJlcznU2p6PXMExrA7n1kJs7scQU4BCoMQ8dYb-Qw5S6ybQgnmOAlMrCeM1OzJMKlIt2B6enL93mOJdG1X9pEWEOpYDS5k-HKpUa6Jz4fvqg4sWYFeZhxfNUkpRoHvh3TW78FNH_PNeLhaBPsFS2pibkwoRFmsL9bGI5ufT6iTrsJvRY6QgqWek9qcUYkjZYP27d_nwI",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHjrSYTvX98z_dlSH-HJKqXf1T4g578YitoeC0mJssm04QY7h6g7IPNqaGpCOKmHJ0SD_yK-6H69VGOqMdHLI3GQDqH6fw71HN24ENjdGNs2yZDLxknmZGdWdO8290k_4KxjWCSykvESH4y6Pd1o_pKqE9oUNjlCavrGHq_-eyU9eJ1H1lzy4O6-QnoFKo1UH-RRcCTwE4InDE1GPdaJE3YQ0",
               "",
               "",
               ""
@@ -5662,12 +5698,12 @@
             ],
             "score": 0.0625,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBj17OKnurLZEN_Ozk51EoIxVRWcuKTzKUd-gz8Z9SlgxU7CvNEcxkL3gUlLq8KxtRuTH9YIH4hmR7GeMshRTfEmx56p8VWMmNk2VadcDtmZkDfQSYxwz7pZK0wb-j7a9inm0m_acf6PnARkxX9wGDhsr-nWmoPs57PuFwILK6ZU5-UpdQ-_lROGzSf0YSWoupWtdlegwGOnVpZZtlVfL-OYm_8Xdfst22OTVC23h6HM5HbUX-Cg",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHjyJo1cxhuBpA5XKVN8o23Yz2goR8tiJpCF3tYabVYx9OQltjznG3ZdA1LwSrRmHBRRSDZLFlkrFXvyqX82IHaUHu5CPfmZq6e0c2u_ihvvg24v1SEvVY2tFKqcuOGYAV_bRHYo7etEie-izK4JPLs_Qrb6v-_YDl1MfEfxRmEfUYAdTPBrDKZNlPOzr2VAlJD3EMItv7ytma_Wzp5BHFYYY5SZFi8sAA_Dayx8EzCGcVr3FJBQ",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBj17OKnurLZEN_Ozk51EoIxVRWcuKTzKUd-gz8Z9SlgxU7CvNEcxkL3gUlLq8KxtRuTH9YIH4hmR7GeMshRTfEmx56p8VWMmNk2VadcDtmZkDfQSYxwz7pZK0wb-j7a9inm0m_acf6PnARkxX9wGDhsr-nWmoPs57PuFwILK6ZU5-UpdQ-_lROGzSf0YSWoupWtdlegwGOnVpZZtlVfL-OYm_8Xdfst22OTVC23h6HM5HbUX-Cg",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHjyJo1cxhuBpA5XKVN8o23Yz2goR8tiJpCF3tYabVYx9OQltjznG3ZdA1LwSrRmHBRRSDZLFlkrFXvyqX82IHaUHu5CPfmZq6e0c2u_ihvvg24v1SEvVY2tFKqcuOGYAV_bRHYo7etEie-izK4JPLs_Qrb6v-_YDl1MfEfxRmEfUYAdTPBrDKZNlPOzr2VAlJD3EMItv7ytma_Wzp5BHFYYY5SZFi8sAA_Dayx8EzCGcVr3FJBQ",
               "",
               "",
               ""
@@ -5675,12 +5711,12 @@
           },
           {
             "template": "default.html",
-            "title": "Build LLM App with Web Search: Step-by-Step Guide - YouTube",
-            "content": "2025年2月9日 ... Learn how to build your own powerful Large Language Model (LLM) application that can search the web, extract information, and answer your ...",
+            "title": "Improved Web Search with Local LLM, SearxNG and Deno 2.0",
+            "content": "2024年11月17日 ... This project is intentionally made as a simple CLI application as there are enough web projects available. Adding REST API to Deno is simple and ...",
             "img_src": "",
             "iframe_src": "",
             "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSmfck5rBwTjHEOPJwO2ijjtVzkwU1DhCZVPtI7dUBN-cYCaqQPa-7j2PQ",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTP4p3Tm0brLu1gylBvMZNrhn4PItI4SUZZOxCaq0BdU4aduyX1zQaBrBc",
             "publishedDate": null,
             "pubdate": "",
             "length": null,
@@ -5698,14 +5734,14 @@
             ],
             "score": 0.058823529411764705,
             "category": "general",
-            "url": "https://www.youtube.com/watch?v=kNgx0AifVo0",
+            "url": "https://pkoretic.medium.com/improved-web-search-with-local-llm-searxng-and-deno-2-0-d587302e8e17",
             "engine": "google cse",
             "parsed_url": [
               "https",
-              "www.youtube.com",
-              "/watch",
+              "pkoretic.medium.com",
+              "/improved-web-search-with-local-llm-searxng-and-deno-2-0-d587302e8e17",
               "",
-              "v=kNgx0AifVo0",
+              "",
               ""
             ]
           },
@@ -5734,12 +5770,48 @@
             ],
             "score": 0.058823529411764705,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBkIcYRUisr1FEBsAvkpBr5_4Az2FB3C-IXfMuRgY6It95hoEigknJGO31D3w2YjfkYOgJtTCVd7Oh6bP3PKuToe18f2b09bR3hLcrVGuWDkQVBrExFaaXqEwZ7C6II_B6-NvsLFFXhcR-5RuhNIPkBez_5TudKlThQvytxGTNMwC15C9osIiwzKu9S7cFZG2eU7ieKeO5JYmIKlXB5SJ2zPhcGKHtXv3dc7KJentAeCLhpoTfBA",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHkF5Gn9KJu5vh9VBpQuMox8Td1SeKyqCrTiMowex_RtoGP957Xc8XUEAyQG_Ld_0vdm8HoQqXlMBlrmqcPgqTurBWm9ZtaB3rqCQNHb4m7wTClDSahg869NnM4dlzJu_TCjeVrL4zRBXEKHtEc7f7UxYLuXF83a3IsmpRjbt3nMlYUR5VABqInMB5FP-i0cu7Gs3fkEVeHNpdM4A6XB9qMBFqIjkSeja8Ge8f3gByZ1zgNa9IAA",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBkIcYRUisr1FEBsAvkpBr5_4Az2FB3C-IXfMuRgY6It95hoEigknJGO31D3w2YjfkYOgJtTCVd7Oh6bP3PKuToe18f2b09bR3hLcrVGuWDkQVBrExFaaXqEwZ7C6II_B6-NvsLFFXhcR-5RuhNIPkBez_5TudKlThQvytxGTNMwC15C9osIiwzKu9S7cFZG2eU7ieKeO5JYmIKlXB5SJ2zPhcGKHtXv3dc7KJentAeCLhpoTfBA",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHkF5Gn9KJu5vh9VBpQuMox8Td1SeKyqCrTiMowex_RtoGP957Xc8XUEAyQG_Ld_0vdm8HoQqXlMBlrmqcPgqTurBWm9ZtaB3rqCQNHb4m7wTClDSahg869NnM4dlzJu_TCjeVrL4zRBXEKHtEc7f7UxYLuXF83a3IsmpRjbt3nMlYUR5VABqInMB5FP-i0cu7Gs3fkEVeHNpdM4A6XB9qMBFqIjkSeja8Ge8f3gByZ1zgNa9IAA",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "OpenAI、Claude、Perplexity 三大AI 搜尋(web search) API 串接指南",
+            "content": "2025年9月14日 ... 本文比較OpenAI、Claude、Perplexity三大AI搜尋API（web search），包含規格、串接方式、重要參數、使用限制。本文將以Python 為例，助你整合LLM與網 ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRE19ufaXLk8oGMbpf8p3R7e43gWLZyG7dowkZBykwCaaI9Ey7urrnoAuc7",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              18
+            ],
+            "score": 0.05555555555555555,
+            "category": "general",
+            "url": "https://vocus.cc/article/68c66ac0fd89780001f57952",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "vocus.cc",
+              "/article/68c66ac0fd89780001f57952",
               "",
               "",
               ""
@@ -5770,120 +5842,12 @@
             ],
             "score": 0.05555555555555555,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBkeOCun-4YLznT-m6ZMrrlAtVjUzm9rYUGKX_dUptg9MYH0MFVOJZBvQFPLWEpqcsBAp4wdR3pyfjxozk6HsTyjY8Hc8VvfLVesM5rkB_wLB5dhbE8rcHGHmHspIkLtk_Q1xaZfsOebYv2inQHxoKkUBgXIi_6orFzxARaBASaoFuPQ4",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHkYbYn4NQF5GjXsKWfMt_J9MrIu5KZBqhtF9i6WW-80DTyePim9oqH-__eBXeZw12oSi992rDnHWARLxVuhVC1xrDZCaFYtCUBXXfCSniANJdPQYJoKQEh45HwjKYSdWZ3A3wGqVZF23PHVJExHJtxnm4w7TeMX45PpZbxzDuJxog9QM",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBkeOCun-4YLznT-m6ZMrrlAtVjUzm9rYUGKX_dUptg9MYH0MFVOJZBvQFPLWEpqcsBAp4wdR3pyfjxozk6HsTyjY8Hc8VvfLVesM5rkB_wLB5dhbE8rcHGHmHspIkLtk_Q1xaZfsOebYv2inQHxoKkUBgXIi_6orFzxARaBASaoFuPQ4",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "Trying to make an LLM Browse the Web | by Kevin - Medium",
-            "content": "2025年3月28日 ... Trying to make an LLM Browse the Web As LLM-based technology advances, one of the hottest topics is LLM-based agents ... Search. Sign up. Sign in.",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTR0WmGa3_aCwo-Tdhw8BDFkkfn1quooVJ1BFYYwa5gQZjI22Eki0rHg9g",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              19
-            ],
-            "score": 0.05263157894736842,
-            "category": "general",
-            "url": "https://medium.com/@dungwoong/trying-to-make-an-llm-browse-the-web-a1210b2b6258",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "medium.com",
-              "/@dungwoong/trying-to-make-an-llm-browse-the-web-a1210b2b6258",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "r/LocalLLaMA on Reddit: Has anybody successfully implemented web ...",
-            "content": "There are 3 options that I have found, they all work. TextGenerationWebui - web_search extension (there is also a DuckDuckGO clone in github)",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://imgs.search.brave.com/y5_mfqoNEjfSW9K4WGs6fXyLnV9NeCwZydyS0yVrnD4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zaGFy/ZS5yZWRkLml0L3By/ZXZpZXcvcG9zdC8x/ODBqejB4",
-            "publishedDate": "2023-11-21T15:46:06",
-            "pubdate": "2023-11-21 15:46:06",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "brave"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              19
-            ],
-            "score": 0.05263157894736842,
-            "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBkl2P68yQ77yFMAA74mz7DvLq_U7QXgFx3EOlZXIRnTmYgN9VnX4BMTvworau8Ss75R5DleSis_-t9vpoF3WxS5xy50IhzOEV6KU6P539xBPp5pLLaKfOmHEO-pbzKHTdHNUFXEVPVr75udlZOiFVObKomxOVRPpYNuyeNs5NXTladPq2A7vY0ivqCB0fWYuI7lVtWqgl-AHoeMRw1d5UHa4tjEyxa8CGWs_D0XbYoXGQHwA",
-            "engine": "brave",
-            "parsed_url": [
-              "http",
-              "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBkl2P68yQ77yFMAA74mz7DvLq_U7QXgFx3EOlZXIRnTmYgN9VnX4BMTvworau8Ss75R5DleSis_-t9vpoF3WxS5xy50IhzOEV6KU6P539xBPp5pLLaKfOmHEO-pbzKHTdHNUFXEVPVr75udlZOiFVObKomxOVRPpYNuyeNs5NXTladPq2A7vY0ivqCB0fWYuI7lVtWqgl-AHoeMRw1d5UHa4tjEyxa8CGWs_D0XbYoXGQHwA",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "template": "default.html",
-            "title": "Tavily",
-            "content": "Tavily is the real‑time search engine for AI agents — Fast and secure APIs for web search and content extraction.",
-            "img_src": "",
-            "iframe_src": "",
-            "audio_src": "",
-            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS2h-8_QXMSAIbf9K3rn7dBP3beBjE15RGsQ2W--5roGS5WXi8wlk1Rc4g",
-            "publishedDate": null,
-            "pubdate": "",
-            "length": null,
-            "views": "",
-            "author": "",
-            "metadata": "",
-            "priority": "",
-            "engines": [
-              "google cse"
-            ],
-            "open_group": false,
-            "close_group": false,
-            "positions": [
-              20
-            ],
-            "score": 0.05,
-            "category": "general",
-            "url": "https://tavily.com/",
-            "engine": "google cse",
-            "parsed_url": [
-              "https",
-              "tavily.com",
-              "/",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHkYbYn4NQF5GjXsKWfMt_J9MrIu5KZBqhtF9i6WW-80DTyePim9oqH-__eBXeZw12oSi992rDnHWARLxVuhVC1xrDZCaFYtCUBXXfCSniANJdPQYJoKQEh45HwjKYSdWZ3A3wGqVZF23PHVJExHJtxnm4w7TeMX45PpZbxzDuJxog9QM",
               "",
               "",
               ""
@@ -5910,18 +5874,54 @@
             "open_group": false,
             "close_group": false,
             "positions": [
-              20
+              19
             ],
-            "score": 0.05,
+            "score": 0.05263157894736842,
             "category": "general",
-            "url": "http:///go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBk-WR7S6v3expnmefjTnbzDI9-mZKfc5KJfAzghNpoNQGdpuZULVqmEBkqU6EebDf3AF69K-FwMkmGoZw-IdgANh3FT10gDoZF0hjOFDeXi47Hyny841GGxgKb8l1hizOy_NDt17Z2Os2wRC0dfGb96wSSXWDXKY4aMRLP-XF7gZOhQg",
+            "url": "http:///go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHkngmiJXPcQAOvXR0osIZI7Whddvh1pCpvkpCS2J3zuhfBgDgfzalnl1dEukgwQG15m9P_7XrEJ6XuRTLcRuXLov10Eq4HHwVz1BenPDsoRaSCsIv2VY4pVKhB_mIl5fVg3F8cNATVDEkQtbGITv2F6-g57DqGHKHBXUmwBnd0fdA2QQ",
             "engine": "brave",
             "parsed_url": [
               "http",
               "",
-              "/go/v1/AV3fRpREPTnCaxDiOAGsOQNDG8iAw6ZO8h4WOabBk-WR7S6v3expnmefjTnbzDI9-mZKfc5KJfAzghNpoNQGdpuZULVqmEBkqU6EebDf3AF69K-FwMkmGoZw-IdgANh3FT10gDoZF0hjOFDeXi47Hyny841GGxgKb8l1hizOy_NDt17Z2Os2wRC0dfGb96wSSXWDXKY4aMRLP-XF7gZOhQg",
+              "/go/v1/AUJq7Q9wiZ54axD4QAGAazTL5Kvaj_OIHInKnMwHkngmiJXPcQAOvXR0osIZI7Whddvh1pCpvkpCS2J3zuhfBgDgfzalnl1dEukgwQG15m9P_7XrEJ6XuRTLcRuXLov10Eq4HHwVz1BenPDsoRaSCsIv2VY4pVKhB_mIl5fVg3F8cNATVDEkQtbGITv2F6-g57DqGHKHBXUmwBnd0fdA2QQ",
               "",
               "",
+              ""
+            ]
+          },
+          {
+            "template": "default.html",
+            "title": "Build LLM App with Web Search: Step-by-Step Guide - YouTube",
+            "content": "2025年2月9日 ... Learn how to build your own powerful Large Language Model (LLM) application that can search the web, extract information, and answer your ...",
+            "img_src": "",
+            "iframe_src": "",
+            "audio_src": "",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSmfck5rBwTjHEOPJwO2ijjtVzkwU1DhCZVPtI7dUBN-cYCaqQPa-7j2PQ",
+            "publishedDate": null,
+            "pubdate": "",
+            "length": null,
+            "views": "",
+            "author": "",
+            "metadata": "",
+            "priority": "",
+            "engines": [
+              "google cse"
+            ],
+            "open_group": false,
+            "close_group": false,
+            "positions": [
+              20
+            ],
+            "score": 0.05,
+            "category": "general",
+            "url": "https://www.youtube.com/watch?v=kNgx0AifVo0",
+            "engine": "google cse",
+            "parsed_url": [
+              "https",
+              "www.youtube.com",
+              "/watch",
+              "",
+              "v=kNgx0AifVo0",
               ""
             ]
           },
@@ -6110,16 +6110,16 @@
         "corrections": [],
         "infoboxes": [],
         "suggestions": [
-          "bedrock web検索",
-          "web search api free",
-          "llm web browsing",
-          "local llm web search",
-          "llm web search tool",
           "ローカルllm web検索",
+          "llm api web search",
+          "local llm web search",
+          "langchain web",
+          "検索api 無料",
           "best llm web search",
           "brave search api",
-          "llm api web search",
-          "検索api 無料"
+          "web search api free",
+          "llm web browsing",
+          "llm web search tool"
         ],
         "unresponsive_engines": [
           [
